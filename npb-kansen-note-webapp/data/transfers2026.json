@@ -4,6 +4,25 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "ソフトバンク",
+      "name": "ホセ・パチェコ",
+      "position": "投手",
+      "date": "2026-11-29",
+      "addedAt": "2026-11-29",
+      "importance": 1,
+      "kind": "新加入",
+      "ikusei": true,
+      "title": "メキシコ出身15歳左腕と育成契約",
+      "detail": "メキシカンリーグのキンタナロー・タイガースに所属していた15歳の左腕と育成契約を結んだと球団が発表。身長186センチ、背番号は172。本人は日本でさらに成長したいと意気込みを語った。",
+      "sources": [
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a2ae1d5e4cffcd9992c2c48558b4402c473f1f1c"
+        ]
+      ]
+    },
+    {
       "type": "mlb",
       "team": "西武",
       "name": "髙橋光成",
