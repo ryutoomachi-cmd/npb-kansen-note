@@ -5,6 +5,50 @@
   "items": [
     {
       "type": "move",
+      "team": "中日",
+      "name": "ライアン・ウォード",
+      "position": "外野手",
+      "date": "2026-11-29",
+      "addedAt": "2026-11-29",
+      "importance": 3,
+      "kind": "新加入",
+      "title": "ドジャースの長距離砲が加入",
+      "detail": "ドジャースで今季メジャーデビューした28歳の左打ち外野手の獲得を中日が発表。メジャーでは20試合で打率.218・3本塁打。マイナー通算168本塁打で、昨季はマイナーで本塁打・打点の二冠とMVPに輝いた。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/6f8531380faa2770e0ef366f2d38f9eafb6a0e26"
+        ],
+        [
+          "中日ドラゴンズ公式",
+          "https://dragons.jp/news/2026/26112902.php"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "中日",
+      "name": "サム・マクウィリアムズ",
+      "position": "投手",
+      "date": "2026-11-29",
+      "addedAt": "2026-11-29",
+      "importance": 2,
+      "kind": "新加入",
+      "title": "201センチの剛腕リリーバー",
+      "detail": "レッドソックス傘下3Aでプレーした31歳の右腕の獲得を中日が発表。身長201センチで最速160キロ（報道により158キロ）。今季は3Aで20試合に登板し3勝2敗2セーブ。抑えの松山へつなぐ役割が期待される。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/6f8531380faa2770e0ef366f2d38f9eafb6a0e26"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/595aea2e4ca94f5121e787bf25c7e98e9327e402"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "ソフトバンク",
       "name": "ホセ・パチェコ",
       "position": "投手",
