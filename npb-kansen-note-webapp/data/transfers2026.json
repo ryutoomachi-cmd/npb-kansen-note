@@ -4,6 +4,53 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "ヤクルト",
+      "from": "巨人",
+      "kind": "新加入",
+      "ikusei": true,
+      "name": "山田龍聖",
+      "position": "投手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 2,
+      "title": "巨人戦力外の元ドラ2左腕が育成で加入",
+      "detail": "2021年ドラフト2位でJR東日本から巨人に入団し、10月に戦力外となってトライアウトに参加した左腕。ヤクルトが育成選手として獲得し、背番号は014。まずは支配下登録を目指す。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/11/30/post2052359/"
+        ],
+        [
+          "ベースボールキング",
+          "https://baseballking.jp/ns/714093/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "西武",
+      "kind": "新加入",
+      "ikusei": true,
+      "name": "ルー・ヘルミグ",
+      "position": "外野手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 1,
+      "title": "ドイツ出身198センチ外野手と育成契約",
+      "detail": "ドイツ代表として前回WBC予選に出場した23歳の外野手。フィリーズ傘下のルーキーリーグやイタリアリーグでのプレー経験がある。球団の「海外戦略」の一環で育成契約を結んだ。",
+      "sources": [
+        [
+          "埼玉西武ライオンズ公式",
+          "https://www.seibulions.jp/news/detail/202601741060.html"
+        ],
+        [
+          "時事ドットコム",
+          "https://www.jiji.com/jc/article?k=2026113000922&g=spo"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "オリックス",
       "name": "アンダーソン・エスピノーザ",
