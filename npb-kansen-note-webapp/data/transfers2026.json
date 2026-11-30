@@ -4,6 +4,48 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "アンダーソン・エスピノーザ",
+      "position": "投手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 3,
+      "title": "最多勝右腕と来季契約合意",
+      "detail": "オリックスが来季の契約合意を正式発表。来日3年目の今季は先発ローテを守って13勝6敗、防御率2.71で自身初の最多勝に輝いた。「来年もいっぱい勝ちましょう」とコメントした。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/bc726d4cb206a48b65edb83b13ca208e829e55a8"
+        ],
+        [
+          "デイリースポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/72ea25da4be65d858f2f4b0f7c5777b5be5a023b"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "アンドレス・マチャド",
+      "position": "投手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 3,
+      "title": "セーブ王の守護神と来季契約合意",
+      "detail": "オリックスが来季の契約合意を正式発表。来日3年目の今季は51試合に登板して35セーブ、防御率1.20で初の最多セーブを獲得した。「来年は優勝し、日本シリーズも制覇したい」と意気込んだ。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/bc726d4cb206a48b65edb83b13ca208e829e55a8"
+        ],
+        [
+          "デイリースポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/72ea25da4be65d858f2f4b0f7c5777b5be5a023b"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "team": "ロッテ",
       "from": "広島",
