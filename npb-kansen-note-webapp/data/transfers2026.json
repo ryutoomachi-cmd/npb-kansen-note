@@ -1,8 +1,103 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "ロッテ",
+      "from": "広島",
+      "kind": "FA移籍",
+      "name": "坂倉将吾",
+      "position": "捕手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 4,
+      "title": "国内FAでロッテ入りが決定",
+      "detail": "国内FA権を行使していた広島の坂倉将吾と契約合意したとロッテが発表。千葉県出身の28歳。今季は4番も務め、打率.251、15本塁打、74打点。得点圏打率.323はリーグ3位だった。",
+      "sources": [
+        [
+          "NHKニュース",
+          "https://news.web.nhk/newsweb/na/nd-20261130de83506"
+        ],
+        [
+          "CoCoKARAnext（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/3d154b226f139f9c9a298ecf9a4c1cf1230e2221"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "広島",
+      "name": "床田寛樹",
+      "position": "投手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 4,
+      "title": "球団初のFA宣言残留",
+      "detail": "国内FA権を行使していた左腕が広島残留を正式表明。広島でFA宣言して残ったのは初めて。今季は初の開幕投手を務め8勝、4年連続でチームの勝ち頭。「このチームで優勝、日本一を取りたい」と話した。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/f94bab56ff3bea0e9c81a2e32a8e665fbc7b8942"
+        ],
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/baseball/carp/2026/11/30/0021088818.shtml"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "阪神",
+      "name": "ラファエル・ドリス",
+      "position": "投手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 2,
+      "title": "来季も阪神と契約",
+      "detail": "阪神が来季の契約を結んだと発表。38歳の救援右腕で、今季は53試合に登板して19セーブ、19ホールドを挙げた。報道では単年契約で年俸はほぼ倍増とみられる。",
+      "sources": [
+        [
+          "デイリースポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/aad254a16d39996828f73b9378a111c6afc8e925"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "阪神",
+      "name": "イーストン・ルーカス",
+      "position": "投手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 2,
+      "title": "来季も阪神と契約",
+      "detail": "阪神が来季の契約を結んだと発表。今季は開幕直後に腰の疲労骨折で長く離脱し、7試合で1勝3敗、防御率3.82。報道では単年契約とみられる。",
+      "sources": [
+        [
+          "デイリースポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/aad254a16d39996828f73b9378a111c6afc8e925"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "阪神",
+      "name": "アンダーソン・セベリーノ",
+      "position": "投手",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "importance": 2,
+      "title": "来季も阪神と契約",
+      "detail": "阪神が来季の契約を結んだと発表。6月に途中加入し、中継ぎで22試合に登板して1勝0敗2ホールド、防御率2.35。報道では単年契約とみられる。",
+      "sources": [
+        [
+          "デイリースポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/aad254a16d39996828f73b9378a111c6afc8e925"
+        ]
+      ]
+    },
     {
       "type": "move",
       "team": "中日",
