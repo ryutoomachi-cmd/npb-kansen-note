@@ -5,6 +5,24 @@
   "items": [
     {
       "type": "stay",
+      "team": "西武",
+      "name": "中村祐太",
+      "position": "投手",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-01",
+      "importance": 2,
+      "ikusei": true,
+      "title": "育成選手として再契約",
+      "detail": "10月末に来季の支配下契約を結ばないと通告されていたが、育成選手として再契約。今季は23試合で防御率1.88と2年連続で1点台を残した救援右腕で、11月に右肩を手術し背番号は116に変わる。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304009/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
       "team": "楽天",
       "name": "渡辺翔太",
       "position": "投手",
