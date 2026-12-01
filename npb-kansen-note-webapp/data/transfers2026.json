@@ -5,6 +5,46 @@
   "items": [
     {
       "type": "stay",
+      "team": "楽天",
+      "name": "渡辺翔太",
+      "position": "投手",
+      "ikusei": true,
+      "date": "2026-12-01",
+      "addedAt": "2026-12-01",
+      "importance": 2,
+      "title": "育成選手として再契約",
+      "detail": "今オフに戦力外通告を受けていた右腕と、楽天が育成選手契約を結んだと発表。プロ1年目に51試合に登板して8勝を挙げた。右ひじ手術明けの今季は一軍6試合で防御率10.50だった。",
+      "sources": [
+        [
+          "パ・リーグ.com（スポーツ報知）",
+          "https://pacificleague.com/news/2026/12/10057564"
+        ],
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/303883/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "横山楓",
+      "position": "投手",
+      "ikusei": true,
+      "date": "2026-12-01",
+      "addedAt": "2026-12-01",
+      "importance": 2,
+      "title": "育成選手として再契約",
+      "detail": "今季は7試合に登板し1勝1敗、防御率3.00。8月に右ひじのトミー・ジョン手術を受けた。オリックスが育成選手契約を結んだと発表し、背番号は52から123に変わる。プロ入り後2度目の育成契約。",
+      "sources": [
+        [
+          "サンケイスポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/c505e4e298f40ed497415d8557d2e6ce22cad8eb"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
       "team": "ロッテ",
       "name": "アンドレ・ジャクソン",
       "position": "投手",
