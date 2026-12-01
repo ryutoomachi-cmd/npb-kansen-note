@@ -4,6 +4,40 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "アンドレ・ジャクソン",
+      "position": "投手",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-01",
+      "importance": 2,
+      "title": "来季の契約で合意、残留が決定",
+      "detail": "今季DeNAから移籍し、25試合に投げて9勝9敗・防御率3.46と先発陣を支えた右腕。ロッテが来季も契約することで合意したと発表し、来季はNPB4年目となる。",
+      "sources": [
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/7bf38434745e2ca6ecb9f8e25c82366d643bbc7a"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "ジョーイ・ルケーシー",
+      "position": "投手",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-01",
+      "importance": 2,
+      "title": "来季の契約で合意、残留が決定",
+      "detail": "加入1年目の今季は6試合に登板して1勝3敗・防御率3.18だった左腕。ロッテが来季の契約で合意したと発表し、2年目もロッテでプレーすることが決まった。",
+      "sources": [
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/7bf38434745e2ca6ecb9f8e25c82366d643bbc7a"
+        ]
+      ]
+    },
+    {
       "type": "retire",
       "team": "ソフトバンク",
       "name": "田上奏大",
