@@ -4,6 +4,29 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "阪神",
+      "from": "ロッテ",
+      "kind": "FA移籍",
+      "name": "小島和哉",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 4,
+      "title": "国内FAで阪神入りが決定",
+      "detail": "ロッテから国内FA権を行使していた左腕。阪神が入団決定を発表した。ロッテでは8年間で通算59勝を挙げた先発の柱。阪神は上林誠知、中川圭太に続き、球団初となる今オフ3人目のFA補強となった。",
+      "sources": [
+        [
+          "新潟日報（共同通信）",
+          "https://www.niigata-nippo.co.jp/articles/-/953804"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/02/post2053471/"
+        ]
+      ]
+    },
+    {
       "type": "free",
       "team": "阪神",
       "name": "中川勇斗",
