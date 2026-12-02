@@ -1,8 +1,165 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "mlb",
+      "team": "日本ハム",
+      "name": "伊藤大海",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 5,
+      "title": "カブスと正式契約、メジャー移籍",
+      "detail": "ポスティングでメジャー挑戦していた右腕と、カブスが2028年の球団オプション付き1年契約を結んだと日本時間2日に発表。来季年俸は700万ドルで保証額は800万ドル。2025年の沢村賞投手。",
+      "sources": [
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/9e9a9463735877859bf8e97aa0cae86152f4b261"
+        ],
+        [
+          "中日スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/be471c80b5a9ee608c81716f592cfa64dcd5f7be"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "楽天",
+      "name": "カーソン・マッカスカー",
+      "position": "内野手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 3,
+      "title": "24本塁打の助っ人が残留決定",
+      "detail": "今季は102試合に出場して打率.246、24本塁打、70打点と主軸を担った。楽天がボイトら外国人4選手と来季も契約すると発表した。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304144/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "楽天",
+      "name": "ルーク・ボイト",
+      "position": "内野手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "来季も楽天でプレー",
+      "detail": "今季は20試合の出場で打率.119、0本塁打、3打点と結果を残せなかったが、楽天が来季も契約すると発表した。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304144/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "楽天",
+      "name": "ホセ・ウレーニャ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "先発右腕の残留が決定",
+      "detail": "今季は16試合に登板して3勝4敗1ホールド、防御率4.01。楽天がマッカスカーらとあわせて来季の契約を結ぶと発表した。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304144/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "楽天",
+      "name": "ジュニオル・マルテ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "救援右腕の残留が決定",
+      "detail": "今季は救援で17試合に登板し0勝2敗5ホールド、防御率4.86。楽天が来季も契約を結ぶと発表した。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304144/"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "DeNA",
+      "name": "ホセ・ルイーズ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "契約満了で自由契約に",
+      "detail": "来日1年目の今季は45試合に登板し1勝2敗15ホールド、防御率3.05と救援陣を支えた。DeNAが契約満了のため保留名簿に載せないと発表した。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304137/"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "DeNA",
+      "name": "ハンセル・マルセリーノ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "契約満了で自由契約に",
+      "detail": "2022年に育成で入団し、2025年に支配下登録された右腕。今季は26試合で1勝1敗5ホールド、防御率5.08で一軍初勝利も挙げた。DeNAが保留名簿に載せないと発表した。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304137/"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "巨人",
+      "name": "フォレスト・ウィットリー",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "自由契約選手として公示",
+      "detail": "加入1年目の右腕。NPBが2日に公示した自由契約選手143人の中に名前が入った。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/02/post2053243/"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "巨人",
+      "name": "アルベルト・バルドナード",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "自由契約選手として公示",
+      "detail": "巨人の左腕。NPBが2日に公示した自由契約選手143人の中に名前が入った。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/02/post2053243/"
+        ]
+      ]
+    },
     {
       "type": "stay",
       "team": "西武",
