@@ -5,6 +5,171 @@
   "items": [
     {
       "type": "free",
+      "team": "阪神",
+      "name": "中川勇斗",
+      "position": "捕手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "阪神",
+      "name": "Ｄ・ガルシア",
+      "position": "外野手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "巨人",
+      "name": "Ｓ・ハワード",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "巨人",
+      "name": "Ｂ・マタ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "巨人",
+      "name": "Ｅ・ルシアーノ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "オリックス",
+      "name": "Ｓ・ジェリー",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "オリックス",
+      "name": "Ｂ・シーモア",
+      "position": "内野手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ロッテ",
+      "name": "Ｊ・カスティーヨ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ロッテ",
+      "name": "Ｓ・ロング",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ロッテ",
+      "name": "Ｇ・ポランコ",
+      "position": "外野手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 3,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "中日",
+      "name": "Ｊ・ボスラー",
+      "position": "外野手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 3,
+      "sources": [
+        [
+          "NPB公式（自由契約選手 公示）",
+          "https://npb.jp/announcement/2026/pn_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
       "team": "ロッテ",
       "name": "ネフタリ・ソト",
       "position": "内野手",
