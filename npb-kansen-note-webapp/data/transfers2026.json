@@ -4,6 +4,57 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "free",
+      "team": "ロッテ",
+      "name": "ネフタリ・ソト",
+      "position": "内野手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 4,
+      "title": "今季の主将が自由契約に",
+      "detail": "DeNA時代に2年連続本塁打王に輝き、2024年からロッテでプレー。今季は外国人選手ながらチームの主将を務めた。NPBが2日に公示した自由契約選手143人の中に名前が入った。",
+      "sources": [
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/267ae1b7fa7a9f493d9ceeea958f7155d89c6f18"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ヤクルト",
+      "name": "ホセ・キハダ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 3,
+      "title": "21セーブの守護神が自由契約",
+      "detail": "来日1年目の今季は開幕から抑えを任され、初登板から10試合連続セーブのプロ野球記録をつくった。41試合で2勝7敗21セーブ、防御率3.86。2日に自由契約が公示された。",
+      "sources": [
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/15004349804d5082bbf5ee0e1c05bd6f44673a8f"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ヤクルト",
+      "name": "ヘスス・リランソ",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02",
+      "importance": 2,
+      "title": "防御率1.42の右腕が自由契約",
+      "detail": "今季は40試合に登板して2勝3敗10ホールド、防御率1.42。序盤は勝ちパターンのセットアッパーとして投げた。2日に自由契約選手として公示された。",
+      "sources": [
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/15004349804d5082bbf5ee0e1c05bd6f44673a8f"
+        ]
+      ]
+    },
+    {
       "type": "mlb",
       "team": "日本ハム",
       "name": "伊藤大海",
