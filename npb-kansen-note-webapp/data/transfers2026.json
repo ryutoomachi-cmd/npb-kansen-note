@@ -4,6 +4,24 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "巨人",
+      "name": "浅野翔吾",
+      "position": "外野手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 4,
+      "ikusei": true,
+      "title": "22年ドラ1、育成選手で再契約",
+      "detail": "高松商高から2022年ドラフト1位で入団した外野手。今季は一軍9試合の出場で、8月に右膝の手術を受け10月に自由契約に。育成選手として再契約し、支配下への復帰を目指す。",
+      "sources": [
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/e683bcaac093edce41a6742cef30c11e8ef9efd8"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "from": "楽天",
       "team": "広島",
