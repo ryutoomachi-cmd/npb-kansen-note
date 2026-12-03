@@ -4,6 +4,24 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "阪神",
+      "name": "Ｄ・ガルシア",
+      "position": "外野手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 2,
+      "ikusei": true,
+      "title": "自由契約の翌日に育成で再契約",
+      "detail": "今年7月に四国IL高知から加入した外野手。12月2日に自由契約選手として公示されたが、翌3日に阪神と育成選手として再契約を結び、来季も阪神でプレーすることになった。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/03/post2054074/"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "from": "日本ハム",
       "team": "阪神",
