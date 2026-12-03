@@ -4,6 +4,67 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "from": "日本ハム",
+      "team": "阪神",
+      "kind": "新加入",
+      "name": "福田俊",
+      "position": "投手",
+      "ikusei": true,
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 2,
+      "title": "元日本ハム左腕と育成契約",
+      "detail": "2018年ドラフト7位で日本ハムに入団したリリーフ左腕。2023年は開幕から29試合連続無失点で防御率0.00。今季は育成選手としてファームで32試合に投げ、自由契約に。背番号は125。",
+      "sources": [
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/5b337ba27f67e4e8e720da4a6735bd7055f34cbb"
+        ],
+        [
+          "デイリースポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/5a0fcafe2d883b25c5a1a85c53d7a5686ff2b56f"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "from": "西武",
+      "team": "阪神",
+      "kind": "新加入",
+      "name": "糸川亮太",
+      "position": "投手",
+      "ikusei": true,
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 2,
+      "title": "元西武のシンカー右腕と育成契約",
+      "detail": "2023年ドラフト7位で西武に入団した右投手で、武器はシンカー。2025年は12試合で防御率2.89。今季は9試合で防御率6.17に終わり戦力外に。背番号は126で、早期の支配下入りを目指す。",
+      "sources": [
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/ed23149a8e2487161041cf6de991e11589507f30"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "広島",
+      "name": "日髙暖己",
+      "position": "投手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 2,
+      "title": "戦力外・トライアウトを経て引退",
+      "detail": "2022年ドラフト5位でオリックスに入団し、2024年1月に西川龍馬の人的補償で広島へ。広島では一軍登板がなく10月に戦力外通告。インスタグラムで引退を発表し、今後は野球関係の仕事に就く。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/03/post2053970/"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "巨人",
       "name": "浅野翔吾",
