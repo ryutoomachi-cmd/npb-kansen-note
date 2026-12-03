@@ -1,8 +1,63 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "from": "楽天",
+      "team": "広島",
+      "kind": "FA移籍",
+      "name": "太田光",
+      "position": "捕手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 4,
+      "title": "広島が太田光を獲得、球団初のFA補強",
+      "detail": "楽天で国内FA権を使った捕手。2020年と2025年にパ・リーグの盗塁阻止率1位になった強肩が持ち味。高校時代を過ごした広島で再出発する。広島が他球団のFA選手を取るのは初めて。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/03/post2053638/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "阪神",
+      "kind": "新加入",
+      "name": "ブラッドリー・ブレイロック",
+      "position": "投手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 3,
+      "title": "25歳の新外国人右腕と契約",
+      "detail": "ブルワーズ、ロッキーズ、マーリンズでプレーした右投手。メジャー通算25試合（うち先発18）で3勝9敗。最速157キロ台の速球を含む6種類の球を投げる。",
+      "sources": [
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/101ebba96008d44435606946e1ee25a9266a89d9"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "萩尾匡也",
+      "position": "外野手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "importance": 2,
+      "ikusei": true,
+      "title": "育成選手として再契約",
+      "detail": "慶大出身の外野手。今季は一軍7試合にとどまり自由契約となったが、一時は引退も考えた末、育成選手として再出発を決めた。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/03/post2053773/"
+        ]
+      ]
+    },
     {
       "type": "move",
       "team": "阪神",
