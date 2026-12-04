@@ -4,6 +4,24 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "曽谷龍平",
+      "position": "投手",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-04",
+      "importance": 3,
+      "ikusei": true,
+      "title": "WBC出場左腕が育成で再契約",
+      "detail": "今季はWBCに出場後、先発ローテーションを担い5勝8敗、防御率4.14。10月に受けたトミー・ジョン手術の影響とみられ、背番号017の育成選手として再契約し、復帰を目指す。",
+      "sources": [
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/c82e74a437c9f1724bdb4ad4bca3859e30690c42"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "team": "ロッテ",
       "from": "広島",
