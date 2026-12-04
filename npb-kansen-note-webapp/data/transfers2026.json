@@ -1,8 +1,26 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "retire",
+      "team": "阪神",
+      "name": "松原快",
+      "position": "投手",
+      "ikusei": true,
+      "date": "2026-12-03",
+      "addedAt": "2026-12-04",
+      "importance": 1,
+      "title": "戦力外の育成右腕が引退",
+      "detail": "2023年育成ドラフト1位で日本海リーグ富山から入団した変則投法の右腕。今季はファームで37試合に登板し2勝、防御率5.19。9月に戦力外となり、背番号123にちなんだ12月3日にインスタグラムで引退を発表した。",
+      "sources": [
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0e6a2a39cecc68d763543e968ea621177cc44397"
+        ]
+      ]
+    },
     {
       "type": "stay",
       "team": "阪神",
