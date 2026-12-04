@@ -4,6 +4,29 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "ロッテ",
+      "from": "広島",
+      "name": "小園海斗",
+      "position": "内野手",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-04",
+      "importance": 5,
+      "kind": "新加入",
+      "title": "広島を戦力外の小園がロッテ入団",
+      "detail": "10月1日に広島から戦力外通告を受けて自由契約となっていた26歳の内野手。ロッテが12月4日に獲得を正式発表し、サブロー監督は「マリーンズで生まれ変わってほしい」と伝えたという。",
+      "sources": [
+        [
+          "中日スポーツ",
+          "https://www.chunichi.co.jp/article/1348662"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/04/post2054161/"
+        ]
+      ]
+    },
+    {
       "type": "retire",
       "team": "阪神",
       "name": "松原快",
