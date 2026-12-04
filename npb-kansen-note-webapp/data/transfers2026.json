@@ -5,6 +5,24 @@
   "items": [
     {
       "type": "stay",
+      "team": "巨人",
+      "name": "北浦竜次",
+      "position": "投手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-04",
+      "importance": 2,
+      "ikusei": true,
+      "title": "前日本ハム左腕が育成で再契約",
+      "detail": "日本ハムを自由契約となり昨オフ巨人に入団した左腕。今季は一軍で13試合に登板したが防御率8.03と苦しみ、自由契約を経て育成選手として再契約した。支配下への返り咲きを目指す。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/97deb1f79e2023134ae0637417adba3ad23cfe86"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
       "team": "オリックス",
       "name": "曽谷龍平",
       "position": "投手",
