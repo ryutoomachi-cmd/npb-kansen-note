@@ -1,8 +1,30 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "ロッテ",
+      "name": "クリス・パダック",
+      "position": "投手",
+      "kind": "新加入",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-05",
+      "importance": 4,
+      "title": "メジャー通算32勝右腕が加入",
+      "detail": "前所属は韓国・サムスン。パドレスなどでメジャー通算32勝を挙げ、昨季は韓国で7勝3敗、防御率2.95。196cmの長身から多彩な変化球を投げ、制球力も高い。サブロー監督は先発として期待している。",
+      "sources": [
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/c8a9f5b0067948ccb0953ed112d16dd2da9920e7"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/05/post2054561/"
+        ]
+      ]
+    },
     {
       "type": "stay",
       "team": "巨人",
