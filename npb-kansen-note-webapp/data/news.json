@@ -2,6 +2,15 @@
   {
     "id": "n1",
     "teamName": "楽天",
+    "date": "2026-12-04",
+    "playerName": "水上桂",
+    "headline": "楽天・水上桂、広島移籍の太田光へ感謝つづる",
+    "summary": "育成捕手の水上桂選手が3日にインスタグラムを更新し、国内FA権で広島へ移った太田光捕手に7年間の感謝を伝えた。来季は交流戦で対戦できるよう頑張ると誓っている。",
+    "source": "https://www.baseballchannel.jp/npb/304660/"
+  },
+  {
+    "id": "n2",
+    "teamName": "楽天",
     "date": "2026-12-02",
     "playerName": "堀内謙伍",
     "headline": "楽天の現役ドラフト候補に堀内謙伍捕手",
@@ -9,7 +18,7 @@
     "source": "https://www.baseballchannel.jp/npb/303947/"
   },
   {
-    "id": "n2",
+    "id": "n3",
     "teamName": "楽天",
     "date": "2026-12-01",
     "playerName": "渡辺翔太",
@@ -18,16 +27,16 @@
     "source": "https://www.baseballchannel.jp/npb/303883/"
   },
   {
-    "id": "n3",
-    "teamName": "楽天",
-    "date": "2026-11-23",
-    "playerName": "甲斐拓也",
-    "headline": "楽天加入の甲斐拓也、巨人への感謝を語る",
-    "summary": "巨人から金銭トレードで楽天に移った甲斐拓也捕手が、21日にインスタグラムで巨人の関係者やファンへ感謝をつづった。「僕の人生の財産です」と記し、新天地で戦う決意も示した。今季は一軍13試合の出場だった。",
-    "source": "https://www.baseballchannel.jp/npb/302848/"
+    "id": "n4",
+    "teamName": "日本ハム",
+    "date": "2026-12-04",
+    "playerName": "鶴岡慎也",
+    "headline": "鶴岡慎也氏、栗山英樹氏の殿堂入りを祝福",
+    "summary": "鶴岡慎也氏が3日にインスタグラムで、栗山英樹氏の野球殿堂入り記念パーティーへの出席を報告した。2012年に選手会長として優勝を味わった日々に触れ、今後も学びたいと綴った。",
+    "source": "https://www.baseballchannel.jp/npb/304671/"
   },
   {
-    "id": "n4",
+    "id": "n5",
     "teamName": "日本ハム",
     "date": "2026-12-03",
     "playerName": "淺間大基",
@@ -36,22 +45,13 @@
     "source": "https://www.baseballchannel.jp/npb/304100/"
   },
   {
-    "id": "n5",
+    "id": "n6",
     "teamName": "日本ハム",
     "date": "2026-12-01",
     "playerName": "水谷瞬",
     "headline": "日本ハム・水谷瞬が契約更改、故障の1年を悔やむ",
     "summary": "水谷瞬外野手が契約更改。今季は故障で62試合の出場にとどまり、打率.239、6本塁打だった。「来シーズンは怪我をしない」と再起を誓った。",
     "source": "https://www.baseballchannel.jp/npb/304041/"
-  },
-  {
-    "id": "n6",
-    "teamName": "日本ハム",
-    "date": "2026-11-27",
-    "playerName": "田宮裕涼",
-    "headline": "日本ハム・田宮裕涼が契約更改、背番号を「64」から「9」へ",
-    "summary": "今季は94試合で打率.266、自己最多の7本塁打。チーム最多の88試合で捕手を務めた。来季は背番号9に変わり、10本塁打・10盗塁・盗塁阻止率4割を目標に掲げた。",
-    "source": "https://www.baseballchannel.jp/npb/303518/"
   },
   {
     "id": "n7",
@@ -83,6 +83,15 @@
   {
     "id": "n10",
     "teamName": "西武",
+    "date": "2026-12-04",
+    "playerName": "武内夏暉",
+    "headline": "西武・武内夏暉が契約更改、自己最多の11勝",
+    "summary": "武内夏暉投手が来季へ契約更改した。今季は23試合すべてに先発して143回を投げ、11勝8敗、防御率3.27。前年の防御率5.26から立て直し、2年ぶりに規定投球回へ到達した。",
+    "source": "https://www.baseballchannel.jp/npb/304665/"
+  },
+  {
+    "id": "n11",
+    "teamName": "西武",
     "date": "2026-12-03",
     "playerName": "",
     "headline": "西武、外崎修汰ら7選手が契約更改",
@@ -90,7 +99,7 @@
     "source": "https://www.baseballchannel.jp/npb/304526/"
   },
   {
-    "id": "n11",
+    "id": "n12",
     "teamName": "西武",
     "date": "2026-12-01",
     "playerName": "岩城颯空",
@@ -99,16 +108,16 @@
     "source": "https://www.baseballchannel.jp/npb/304048/"
   },
   {
-    "id": "n12",
-    "teamName": "西武",
-    "date": "2026-11-19",
-    "playerName": "",
-    "headline": "西武、戦力外の4選手と育成契約を結ぶ",
-    "summary": "西武は19日、青山美夏人投手、牧野翔矢捕手、古川雄大外野手、林冠臣外野手の4人と、来季の育成選手契約を結んだと発表しました。10月26日に戦力外を通告されていた選手たちです。",
-    "source": "https://www.baseballchannel.jp/npb/302472/"
+    "id": "n13",
+    "teamName": "ロッテ",
+    "date": "2026-12-04",
+    "playerName": "小園海斗",
+    "headline": "広島を退団の小園海斗がロッテ入団を報告",
+    "summary": "今季限りで広島を退団した小園海斗内野手が、インスタグラムでロッテ入団を報告した。中学時代のチームメートだった藤原恭大選手との再会を喜び、サブロー監督の胴上げを目標に掲げた。",
+    "source": "https://www.baseballchannel.jp/npb/304590/"
   },
   {
-    "id": "n13",
+    "id": "n14",
     "teamName": "ロッテ",
     "date": "2026-12-03",
     "playerName": "山口航輝",
@@ -117,7 +126,7 @@
     "source": "https://www.baseballchannel.jp/npb/304522/"
   },
   {
-    "id": "n14",
+    "id": "n15",
     "teamName": "ロッテ",
     "date": "2026-12-01",
     "playerName": "",
@@ -126,40 +135,31 @@
     "source": "https://www.baseballchannel.jp/npb/303880/"
   },
   {
-    "id": "n15",
-    "teamName": "ロッテ",
-    "date": "2026-11-26",
-    "playerName": "",
-    "headline": "ロッテ、ベストナイン・GG賞の受賞記念グッズを販売",
-    "summary": "ベストナインの佐藤都志也と西川史礁、ゴールデン・グラブ賞の小川龍成と藤原恭大の受賞を記念したグッズが、11月27日正午から公式ストアで予約受付となる。",
-    "source": "https://www.baseballchannel.jp/npb/303470/"
-  },
-  {
     "id": "n16",
     "teamName": "オリックス",
-    "date": "2026-12-01",
-    "playerName": "横山楓",
-    "headline": "オリックス、戦力外の横山楓投手と育成契約",
-    "summary": "10月に戦力外通告を受けた28歳の横山楓投手が、育成選手として再契約。8月に右肘の靱帯再建術を受けており、背番号は123。育成契約は2度目となる。",
-    "source": "https://www.baseballchannel.jp/npb/304003/"
+    "date": "2026-12-05",
+    "playerName": "才木海翔",
+    "headline": "オリックス・才木海翔が契約更改",
+    "summary": "才木海翔投手が来季に向けて契約更改を行った。球団の発表は12月1日で、金額は記事に出ていない。オリックスの契約更改が続く中で、来季の巻き返しに注目が集まる。",
+    "source": "https://www.baseballchannel.jp/npb/304756/"
   },
   {
     "id": "n17",
     "teamName": "オリックス",
-    "date": "2026-11-17",
-    "playerName": "阿部翔太",
-    "headline": "オリックス戦力外の阿部翔太、トライアウトで3者凡退",
-    "summary": "オリックスを戦力外となった34歳の阿部翔太投手がトライアウトで3人を無安打に抑えました。サイドスローから本来のオーバースローに戻し、最速147キロを計測しました。",
-    "source": "https://www.baseballchannel.jp/npb/302096/"
+    "date": "2026-12-05",
+    "playerName": "田嶋大樹",
+    "headline": "オリックス・田嶋大樹が国内FA権取得も残留",
+    "summary": "田嶋大樹投手が契約更改し、取得した国内FA権を行使せず残留した。球団からは来季も先発ローテーションでと期待された。今季は18試合で2勝5敗、防御率5.89だった。",
+    "source": "https://www.baseballchannel.jp/npb/304752/"
   },
   {
     "id": "n18",
     "teamName": "オリックス",
-    "date": "2026-11-17",
-    "playerName": "東松快征",
-    "headline": "オリックス・東松快征、初勝利の金色の記念球を公開",
-    "summary": "21歳の左腕が、担当スカウトから贈られた初勝利の記念ボールをSNSで紹介しました。初勝利は9月22日のロッテ戦。今季は一軍7試合に登板し1勝1敗でした。",
-    "source": "https://www.baseballchannel.jp/npb/301912/"
+    "date": "2026-12-05",
+    "playerName": "吉田輝星",
+    "headline": "オリックス・吉田輝星が契約更改、来季は先発再挑戦",
+    "summary": "吉田輝星投手が契約更改した。今季は26試合に登板して2勝2敗8ホールド、防御率4.22。昨年の右肘手術からの復帰を経て、来季は先発に再び挑戦する意気込みだ。",
+    "source": "https://www.baseballchannel.jp/npb/304749/"
   },
   {
     "id": "n19",
@@ -191,29 +191,29 @@
   {
     "id": "n22",
     "teamName": "阪神",
+    "date": "2026-12-05",
+    "playerName": "大竹耕太郎",
+    "headline": "阪神・大竹耕太郎が契約更改、4年連続防御率2点台",
+    "summary": "大竹耕太郎投手が来季へ契約更改した。今季は18試合で7勝9敗、防御率2.74。阪神移籍後初の負け越しだったが、防御率は2023年から4年連続で2点台を保った。",
+    "source": "https://www.baseballchannel.jp/npb/304739/"
+  },
+  {
+    "id": "n23",
+    "teamName": "阪神",
+    "date": "2026-12-05",
+    "playerName": "福田俊",
+    "headline": "日本ハム退団の福田俊、阪神入りの胸中を告白",
+    "summary": "日本ハムを退団し阪神と育成契約を結んだ福田俊投手が、インスタグラムで8年間への感謝を語った。悔しさは忘れていないとし、背番号125で支配下と一軍復帰を目指す。",
+    "source": "https://www.baseballchannel.jp/npb/304726/"
+  },
+  {
+    "id": "n24",
+    "teamName": "阪神",
     "date": "2026-12-03",
     "playerName": "近本光司",
     "headline": "阪神・近本光司が契約更改",
     "summary": "阪神は12月3日、契約更改を行った選手として近本光司選手を発表しました。リードオフマンとして来季の活躍が期待されます。",
     "source": "https://www.baseballchannel.jp/npb/304483/"
-  },
-  {
-    "id": "n23",
-    "teamName": "阪神",
-    "date": "2026-12-01",
-    "playerName": "馬場拓海",
-    "headline": "阪神、ドラフト2位の馬場拓海投手と仮契約",
-    "summary": "阪神は日体大の馬場拓海投手と仮契約。最速155キロで、変則的なトルネード気味のフォームが持ち味。今秋は5勝2敗、防御率1.24でベストナインに選ばれた。",
-    "source": "https://www.baseballchannel.jp/npb/304015/"
-  },
-  {
-    "id": "n24",
-    "teamName": "阪神",
-    "date": "2026-11-29",
-    "playerName": "木下里都",
-    "headline": "阪神・木下里都が契約更改、自己最速161キロの右腕",
-    "summary": "45試合に登板して4勝2敗16ホールド、防御率1.58。シーズン途中から終盤を任され、8月には自己最速の161キロも記録。来季に向けて契約を更改しました。",
-    "source": "https://www.baseballchannel.jp/npb/303671/"
   },
   {
     "id": "n25",
@@ -272,6 +272,15 @@
   {
     "id": "n31",
     "teamName": "広島",
+    "date": "2026-12-04",
+    "playerName": "床田寛樹",
+    "headline": "広島・床田寛樹が4年12億円で残留、球団史上初",
+    "summary": "床田寛樹投手が4年総額12億円で契約更改した。今季取得した国内FA権を行使したうえで残留を決め、球団史上初のFA宣言残留となった。",
+    "source": "https://www.baseballchannel.jp/npb/304659/"
+  },
+  {
+    "id": "n32",
+    "teamName": "広島",
     "date": "2026-12-03",
     "playerName": "末包昇大",
     "headline": "広島の現役ドラフト注目選手に末包昇大",
@@ -279,7 +288,7 @@
     "source": "https://www.baseballchannel.jp/npb/304334/"
   },
   {
-    "id": "n32",
+    "id": "n33",
     "teamName": "広島",
     "date": "2026-12-01",
     "playerName": "大瀬良大地",
@@ -288,39 +297,30 @@
     "source": "https://www.baseballchannel.jp/npb/303969/"
   },
   {
-    "id": "n33",
-    "teamName": "広島",
-    "date": "2026-11-27",
-    "playerName": "辰見鴻之介",
-    "headline": "広島・辰見鴻之介が契約更改、代走盗塁の新記録を樹立",
-    "summary": "現役ドラフトで楽天から加入し、今季は71試合で28盗塁をマーク。代走での盗塁数が47年ぶりにプロ野球記録を更新した。来季は盗塁王を目指すと意気込んだ。",
-    "source": "https://www.baseballchannel.jp/npb/303598/"
+    "id": "n34",
+    "teamName": "ヤクルト",
+    "date": "2026-12-05",
+    "playerName": "丸山翔大",
+    "headline": "ヤクルト・丸山翔大が契約更改、自己最多40試合登板",
+    "summary": "丸山翔大投手が来季へ契約更改した。今季は救援で自己最多の40試合に登板し、0勝2敗7ホールド、防御率3.71。「ここがむしろスタート」と、さらなる飛躍を誓った。",
+    "source": "https://www.baseballchannel.jp/npb/304724/"
   },
   {
-    "id": "n34",
+    "id": "n35",
+    "teamName": "ヤクルト",
+    "date": "2026-12-04",
+    "playerName": "丸山和郁",
+    "headline": "ヤクルト・丸山和郁が契約更改、打率.328も故障に泣く",
+    "summary": "丸山和郁外野手が契約更改した。5月1日のDeNA戦でサイクル安打を達成し、打率.328と好成績だったが、故障で出場は54試合。来季は全試合出場を目標にしている。",
+    "source": "https://www.baseballchannel.jp/npb/304690/"
+  },
+  {
+    "id": "n36",
     "teamName": "ヤクルト",
     "date": "2026-12-03",
     "playerName": "",
     "headline": "ヤクルト、石原勇輝ら7選手が契約更改",
     "summary": "ヤクルトは12月3日、山崎太陽投手、橋本星哉投手、矢野泰二郎選手、石原勇輝投手、石井巧選手、澤井廉選手ら7人の契約更改を発表しました。",
     "source": "https://www.baseballchannel.jp/npb/304528/"
-  },
-  {
-    "id": "n35",
-    "teamName": "ヤクルト",
-    "date": "2026-11-30",
-    "playerName": "澤井廉",
-    "headline": "ヤクルトの現役ドラフト候補に澤井廉外野手",
-    "summary": "ベースボールチャンネルが現役ドラフトの注目選手として、26歳の澤井廉外野手を紹介。今季は二軍で10本塁打、OPS.900だが、一軍では打率.191だった。",
-    "source": "https://www.baseballchannel.jp/npb/303501/"
-  },
-  {
-    "id": "n36",
-    "teamName": "ヤクルト",
-    "date": "2026-11-20",
-    "playerName": "石原勇輝",
-    "headline": "ヤクルト・石原勇輝が契約更改、今季は一軍23登板",
-    "summary": "ヤクルトの石原勇輝投手が契約を更改した。明大出身で2023年ドラフト3位の左腕。今季は自己最多の23試合に登板し、0勝1敗2ホールド、防御率4.12だった。",
-    "source": "https://www.baseballchannel.jp/npb/302478/"
   }
 ]
