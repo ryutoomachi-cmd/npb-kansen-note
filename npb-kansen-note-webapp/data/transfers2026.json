@@ -4,6 +4,25 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "楽天",
+      "name": "劉致榮",
+      "position": "投手",
+      "date": "2026-09-30",
+      "addedAt": "2026-12-06",
+      "importance": 1,
+      "kind": "新加入",
+      "ikusei": true,
+      "title": "台湾出身右腕と育成契約",
+      "detail": "台湾出身の27歳の右投手。2019年のアジア選手権でMVPを獲得し、レッドソックス傘下のマイナーでプレーしていた。楽天が育成契約での合意を発表し、背番号は101。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/292628/"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "ソフトバンク",
       "date": "2026-12-06",
