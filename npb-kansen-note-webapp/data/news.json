@@ -56,6 +56,24 @@
   {
     "id": "n7",
     "teamName": "ソフトバンク",
+    "date": "2026-12-06",
+    "playerName": "秋広優人",
+    "headline": "ソフトバンク・秋広優人が育成契約で残留、背番号168",
+    "summary": "巨人時代の2023年に121試合へ出場した大型内野手が、戦力外通告を経て育成契約を結んだ。今季は2軍で打率.205、10本塁打。来季は支配下復帰と1軍での再起を目指す。",
+    "source": "https://www.baseballchannel.jp/npb/304796/"
+  },
+  {
+    "id": "n8",
+    "teamName": "ソフトバンク",
+    "date": "2026-12-06",
+    "playerName": "木村大成",
+    "headline": "ソフトバンク・木村大成が育成契約へ、背番号167で再起",
+    "summary": "高卒ドラフト3位の左腕が、戦力外通告のあと育成選手として来季契約を結んだ。今季は2軍で27試合に投げ防御率4.54。1軍登板はなく、支配下復帰を目標にする。",
+    "source": "https://www.baseballchannel.jp/npb/304789/"
+  },
+  {
+    "id": "n9",
+    "teamName": "ソフトバンク",
     "date": "2026-12-01",
     "playerName": "田上奏大",
     "headline": "ソフトバンク戦力外の田上奏大投手が引退を表明",
@@ -63,16 +81,7 @@
     "source": "https://www.baseballchannel.jp/npb/303885/"
   },
   {
-    "id": "n8",
-    "teamName": "ソフトバンク",
-    "date": "2026-12-01",
-    "playerName": "廣瀨隆太",
-    "headline": "ソフトバンクの現役ドラフト候補6人を紹介",
-    "summary": "ベースボールチャンネルがソフトバンクの現役ドラフト候補6人を紹介。廣瀨隆太選手は二軍で打率.304と好成績だが、一軍では出場機会が限られている。",
-    "source": "https://www.baseballchannel.jp/npb/303907/"
-  },
-  {
-    "id": "n9",
+    "id": "n10",
     "teamName": "ソフトバンク",
     "date": "2026-11-25",
     "playerName": "栗原陵矢",
@@ -81,7 +90,16 @@
     "source": "https://www.baseballchannel.jp/npb/303243/"
   },
   {
-    "id": "n10",
+    "id": "n11",
+    "teamName": "西武",
+    "date": "2026-12-05",
+    "playerName": "松本航",
+    "headline": "西武の現役ドラフト候補6人、松本航投手らに注目",
+    "summary": "西武の現役ドラフト候補を紹介する記事。2021年に自己最多の10勝を挙げた松本航投手は、故障や不振が続き、今季は1軍で防御率6.97だった。",
+    "source": "https://www.baseballchannel.jp/npb/304406/"
+  },
+  {
+    "id": "n12",
     "teamName": "西武",
     "date": "2026-12-04",
     "playerName": "武内夏暉",
@@ -90,7 +108,7 @@
     "source": "https://www.baseballchannel.jp/npb/304665/"
   },
   {
-    "id": "n11",
+    "id": "n13",
     "teamName": "西武",
     "date": "2026-12-03",
     "playerName": "",
@@ -99,16 +117,7 @@
     "source": "https://www.baseballchannel.jp/npb/304526/"
   },
   {
-    "id": "n12",
-    "teamName": "西武",
-    "date": "2026-12-01",
-    "playerName": "岩城颯空",
-    "headline": "西武のルーキー守護神・岩城颯空が契約更改",
-    "summary": "ドラフト2位で入団した左腕の岩城颯空投手が契約更改。1年目から守護神を任され、31登板で2勝1敗18セーブ、防御率3.52。オールスターにも選ばれた。",
-    "source": "https://www.baseballchannel.jp/npb/304048/"
-  },
-  {
-    "id": "n13",
+    "id": "n14",
     "teamName": "ロッテ",
     "date": "2026-12-04",
     "playerName": "小園海斗",
@@ -117,7 +126,7 @@
     "source": "https://www.baseballchannel.jp/npb/304590/"
   },
   {
-    "id": "n14",
+    "id": "n15",
     "teamName": "ロッテ",
     "date": "2026-12-03",
     "playerName": "山口航輝",
@@ -126,7 +135,7 @@
     "source": "https://www.baseballchannel.jp/npb/304522/"
   },
   {
-    "id": "n15",
+    "id": "n16",
     "teamName": "ロッテ",
     "date": "2026-12-01",
     "playerName": "",
@@ -135,7 +144,7 @@
     "source": "https://www.baseballchannel.jp/npb/303880/"
   },
   {
-    "id": "n16",
+    "id": "n17",
     "teamName": "オリックス",
     "date": "2026-12-05",
     "playerName": "才木海翔",
@@ -144,7 +153,7 @@
     "source": "https://www.baseballchannel.jp/npb/304756/"
   },
   {
-    "id": "n17",
+    "id": "n18",
     "teamName": "オリックス",
     "date": "2026-12-05",
     "playerName": "田嶋大樹",
@@ -153,7 +162,7 @@
     "source": "https://www.baseballchannel.jp/npb/304752/"
   },
   {
-    "id": "n18",
+    "id": "n19",
     "teamName": "オリックス",
     "date": "2026-12-05",
     "playerName": "吉田輝星",
@@ -162,7 +171,7 @@
     "source": "https://www.baseballchannel.jp/npb/304749/"
   },
   {
-    "id": "n19",
+    "id": "n20",
     "teamName": "巨人",
     "date": "2026-12-03",
     "playerName": "浅野翔吾",
@@ -171,7 +180,7 @@
     "source": "https://www.baseballchannel.jp/npb/304481/"
   },
   {
-    "id": "n20",
+    "id": "n21",
     "teamName": "巨人",
     "date": "2026-12-01",
     "playerName": "代木大和",
@@ -180,7 +189,7 @@
     "source": "https://www.baseballchannel.jp/npb/304051/"
   },
   {
-    "id": "n21",
+    "id": "n22",
     "teamName": "巨人",
     "date": "2026-11-25",
     "playerName": "竹丸和幸",
@@ -189,7 +198,7 @@
     "source": "https://www.baseballchannel.jp/npb/303235/"
   },
   {
-    "id": "n22",
+    "id": "n23",
     "teamName": "阪神",
     "date": "2026-12-05",
     "playerName": "大竹耕太郎",
@@ -198,7 +207,7 @@
     "source": "https://www.baseballchannel.jp/npb/304739/"
   },
   {
-    "id": "n23",
+    "id": "n24",
     "teamName": "阪神",
     "date": "2026-12-05",
     "playerName": "福田俊",
@@ -207,7 +216,7 @@
     "source": "https://www.baseballchannel.jp/npb/304726/"
   },
   {
-    "id": "n24",
+    "id": "n25",
     "teamName": "阪神",
     "date": "2026-12-03",
     "playerName": "近本光司",
@@ -216,7 +225,7 @@
     "source": "https://www.baseballchannel.jp/npb/304483/"
   },
   {
-    "id": "n25",
+    "id": "n26",
     "teamName": "中日",
     "date": "2026-11-29",
     "playerName": "石川昂弥",
@@ -225,7 +234,7 @@
     "source": "https://www.baseballchannel.jp/npb/303654/"
   },
   {
-    "id": "n26",
+    "id": "n27",
     "teamName": "中日",
     "date": "2026-11-28",
     "playerName": "金丸夢斗",
@@ -234,7 +243,7 @@
     "source": "https://www.baseballchannel.jp/npb/303664/"
   },
   {
-    "id": "n27",
+    "id": "n28",
     "teamName": "中日",
     "date": "2026-11-28",
     "playerName": "村松開人",
@@ -243,7 +252,16 @@
     "source": "https://www.baseballchannel.jp/npb/303659/"
   },
   {
-    "id": "n28",
+    "id": "n29",
+    "teamName": "DeNA",
+    "date": "2026-12-05",
+    "playerName": "森敬斗",
+    "headline": "DeNAの現役ドラフト注目選手に森敬斗、外野へ転向",
+    "summary": "ドラフト1位で入団した内野手の森敬斗が注目選手として紹介された。今季は開幕から2軍で外野へコンバートされ、1軍出場は3試合。環境が変われば飛躍の可能性があるという。",
+    "source": "https://www.baseballchannel.jp/npb/303420/"
+  },
+  {
+    "id": "n30",
     "teamName": "DeNA",
     "date": "2026-12-01",
     "playerName": "松本凌人",
@@ -252,7 +270,7 @@
     "source": "https://www.baseballchannel.jp/npb/302858/"
   },
   {
-    "id": "n29",
+    "id": "n31",
     "teamName": "DeNA",
     "date": "2026-11-24",
     "playerName": "レイノルズ",
@@ -261,16 +279,7 @@
     "source": "https://www.baseballchannel.jp/npb/302946/"
   },
   {
-    "id": "n30",
-    "teamName": "DeNA",
-    "date": "2026-11-21",
-    "playerName": "宗佑磨",
-    "headline": "DeNA、オリックスからFAの宗佑磨内野手の獲得を正式発表",
-    "summary": "オリックスから国内FA権を行使した宗内野手の入団をDeNAが発表した。FA補強は2017年オフの大和以来9年ぶり。今季は134試合で打率.245、14本塁打、65打点で、ゴールデン・グラブ賞も受賞した。",
-    "source": "https://www.baseballchannel.jp/npb/302725/"
-  },
-  {
-    "id": "n31",
+    "id": "n32",
     "teamName": "広島",
     "date": "2026-12-04",
     "playerName": "床田寛樹",
@@ -279,7 +288,7 @@
     "source": "https://www.baseballchannel.jp/npb/304659/"
   },
   {
-    "id": "n32",
+    "id": "n33",
     "teamName": "広島",
     "date": "2026-12-03",
     "playerName": "末包昇大",
@@ -288,7 +297,7 @@
     "source": "https://www.baseballchannel.jp/npb/304334/"
   },
   {
-    "id": "n33",
+    "id": "n34",
     "teamName": "広島",
     "date": "2026-12-01",
     "playerName": "大瀬良大地",
@@ -297,7 +306,7 @@
     "source": "https://www.baseballchannel.jp/npb/303969/"
   },
   {
-    "id": "n34",
+    "id": "n35",
     "teamName": "ヤクルト",
     "date": "2026-12-05",
     "playerName": "丸山翔大",
@@ -306,7 +315,7 @@
     "source": "https://www.baseballchannel.jp/npb/304724/"
   },
   {
-    "id": "n35",
+    "id": "n36",
     "teamName": "ヤクルト",
     "date": "2026-12-04",
     "playerName": "丸山和郁",
@@ -315,7 +324,7 @@
     "source": "https://www.baseballchannel.jp/npb/304690/"
   },
   {
-    "id": "n36",
+    "id": "n37",
     "teamName": "ヤクルト",
     "date": "2026-12-03",
     "playerName": "",
