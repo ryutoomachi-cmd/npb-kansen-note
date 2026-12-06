@@ -1,8 +1,86 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "ヤクルト",
+      "position": "投手",
+      "kind": "新加入",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-06",
+      "name": "ギャレット・アクトン",
+      "importance": 3,
+      "title": "前ツインズ右腕が加入、背番号11",
+      "detail": "前所属はメジャーのツインズ。今季はメジャーで7試合に登板し1勝1敗、防御率5.73。マイナー通算では17セーブを挙げている28歳の右腕で、守護神だったキハダの背番号11を受け継ぐ。",
+      "sources": [
+        [
+          "ヤクルト球団公式",
+          "https://www.yakult-swallows.co.jp/news/detail/32776"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/05/post2054719/"
+        ],
+        [
+          "CoCoKARAnext（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a9f6787ceaaabb2688ebd3739a418b5b3b077812"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ヤクルト",
+      "position": "投手",
+      "kind": "新加入",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-06",
+      "name": "ランデン・ブラッサ",
+      "importance": 2,
+      "title": "カナダ出身の長身右腕が加入",
+      "detail": "前所属はメキシカンリーグのドラードス・デ・チワワ。カナダ出身の30歳で、身長193cmの右腕。背番号は71。投手陣の立て直しを図るヤクルトが獲得した新外国人3投手の1人。",
+      "sources": [
+        [
+          "ヤクルト球団公式",
+          "https://www.yakult-swallows.co.jp/news/detail/32776"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/05/post2054719/"
+        ],
+        [
+          "CoCoKARAnext（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a9f6787ceaaabb2688ebd3739a418b5b3b077812"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ヤクルト",
+      "position": "投手",
+      "kind": "新加入",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-06",
+      "name": "ニック・ガルシア",
+      "importance": 2,
+      "title": "193cmの大型右腕が加入",
+      "detail": "前所属はマリナーズ傘下3Aのタコマ・レイニアーズ。メジャー登板経験はなく、マイナー通算171試合で21勝23敗、防御率4.54。27歳の大型右腕で、背番号は50。",
+      "sources": [
+        [
+          "ヤクルト球団公式",
+          "https://www.yakult-swallows.co.jp/news/detail/32776"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/05/post2054719/"
+        ],
+        [
+          "CoCoKARAnext（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a9f6787ceaaabb2688ebd3739a418b5b3b077812"
+        ]
+      ]
+    },
     {
       "type": "move",
       "team": "ロッテ",
