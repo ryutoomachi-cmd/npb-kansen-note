@@ -4,6 +4,78 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "date": "2026-12-06",
+      "addedAt": "2026-12-06",
+      "ikusei": true,
+      "sources": [
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/cbcf90d2c2f33a8fb8c0591b15f56056607c4c24"
+        ]
+      ],
+      "name": "秋広優人",
+      "position": "内野手",
+      "importance": 3,
+      "title": "秋広優人が育成で再契約",
+      "detail": "2020年ドラフト5位で巨人に入り、2025年5月のトレードでソフトバンクへ。今季は一軍出場がなく、ファームで97試合・打率.205・10本塁打。自由契約を経て育成選手として再契約し、背番号は168になった。"
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "date": "2026-12-06",
+      "addedAt": "2026-12-06",
+      "ikusei": true,
+      "sources": [
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/cbcf90d2c2f33a8fb8c0591b15f56056607c4c24"
+        ]
+      ],
+      "name": "木村大成",
+      "position": "投手",
+      "importance": 1,
+      "title": "5年目左腕が育成で再契約",
+      "detail": "プロ5年目の今季は一軍登板がなく、ファームで27試合に登板して防御率4.54。自由契約を経て育成選手として再契約した。背番号は167。"
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "date": "2026-12-06",
+      "addedAt": "2026-12-06",
+      "ikusei": true,
+      "sources": [
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/cbcf90d2c2f33a8fb8c0591b15f56056607c4c24"
+        ]
+      ],
+      "name": "相良雅斗",
+      "position": "投手",
+      "importance": 1,
+      "title": "右ひじ手術からの復帰目指し育成再契約",
+      "detail": "2025年ドラフト4位で入団。右ひじのトミー・ジョン手術からの復帰を目指しており、自由契約を経て育成選手として再契約した。背番号は166。"
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "date": "2026-12-06",
+      "addedAt": "2026-12-06",
+      "ikusei": true,
+      "sources": [
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/cbcf90d2c2f33a8fb8c0591b15f56056607c4c24"
+        ]
+      ],
+      "name": "安德駿",
+      "position": "投手",
+      "importance": 1,
+      "title": "右ひじ手術からの復帰目指し育成再契約",
+      "detail": "2024年ドラフト3位で入団。右ひじのトミー・ジョン手術からの復帰を目指しており、自由契約を経て育成選手として再契約した。背番号は165。"
+    },
+    {
       "type": "move",
       "team": "ヤクルト",
       "position": "投手",
