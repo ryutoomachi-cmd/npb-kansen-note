@@ -1,8 +1,32 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "オリックス",
+      "from": "西武",
+      "name": "シンクレア",
+      "position": "投手",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-08",
+      "importance": 2,
+      "kind": "新加入",
+      "ikusei": true,
+      "title": "前西武の大型左腕が育成で入団",
+      "detail": "カナダ出身、身長193cmの25歳左腕。2023年育成ドラフト1位で西武に入ったが、3年間で一軍登板はなく今季限りで退団。オリックスと育成契約を結び、背番号は129で再出発する。",
+      "sources": [
+        [
+          "まるスポ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a2527fab2dfe57b99e68f2db0d254f897b3cd009"
+        ],
+        [
+          "ベースボールキング（マイナビニュース）",
+          "https://news.mynavi.jp/article/20261207-5509125/"
+        ]
+      ]
+    },
     {
       "type": "move",
       "team": "ヤクルト",
