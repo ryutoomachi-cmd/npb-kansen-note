@@ -4,6 +4,286 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "オリックス",
+      "from": "中日",
+      "kind": "現役ドラフト",
+      "name": "仲地礼亜",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 3,
+      "title": "中日の22年ドラ1右腕がオリックスへ",
+      "detail": "沖縄大から2022年ドラフト1位で中日に入団し、1年目に初勝利。今季は一軍5試合で防御率9.00だったが、二軍では17試合（13先発）で4勝、防御率2.99を残した。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/09/post2056120/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "日本ハム",
+      "from": "ソフトバンク",
+      "kind": "現役ドラフト",
+      "name": "大竹風雅",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 3,
+      "title": "今季防御率0.00右腕が日本ハムへ",
+      "detail": "2021年ドラフト5位でソフトバンクに入団後、右肘の手術を受けて育成契約に。今季4月に支配下へ復帰し、最速155キロを記録。一軍6試合で防御率0.00だった。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "西スポWEB OTTO!",
+          "https://nishispo.nishinippon.co.jp/article/1064435"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/09/post2056120/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ソフトバンク",
+      "from": "日本ハム",
+      "kind": "現役ドラフト",
+      "name": "上川畑大悟",
+      "position": "内野手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 3,
+      "title": "俊足内野手がソフトバンクへ",
+      "detail": "2021年ドラフトで日本ハムに入団し、プロ1年目に打率.291をマーク。5年間で通算352試合に出場した俊足の内野手。現役ドラフトでソフトバンクに移る。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/09/post2056120/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "広島",
+      "from": "巨人",
+      "kind": "現役ドラフト",
+      "name": "泉圭輔",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 3,
+      "title": "巨人の救援右腕が広島へ",
+      "detail": "2018年ドラフト6位でソフトバンクに入団し、2023年オフにトレードで巨人へ。今季は16試合で防御率2.45。通算179試合で5勝5敗1セーブ28ホールド、防御率2.93。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "スポーツ報知（Infoseekニュース）",
+          "https://news.infoseek.co.jp/article/hochi_20261209-OHT1T51026/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "阪神",
+      "from": "西武",
+      "kind": "現役ドラフト",
+      "name": "山村崇嘉",
+      "position": "内野手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 3,
+      "title": "長打力が魅力の内野手が阪神へ",
+      "detail": "東海大相模高で通算49本塁打、2020年ドラフト3位で西武入り。一軍で4番を打った経験もあり、2025年は自己最多71試合に出場。今季は一軍29試合で打率.200だったが、二軍では打率.341を残した。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304406/3/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ヤクルト",
+      "from": "DeNA",
+      "kind": "現役ドラフト",
+      "name": "関根大気",
+      "position": "外野手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 3,
+      "title": "DeNA一筋13年の外野手がヤクルトへ",
+      "detail": "DeNAで13年間プレーした外野手が現役ドラフトでヤクルトへ移籍。球団を通じて「13年プレーさせていただいた事実は変わらないですし、横浜のことも大好きです」と感謝のコメントを出した。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "横浜DeNAベイスターズ",
+          "https://www.baystars.co.jp/news/2026/12/1209_04.php"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "DeNA",
+      "from": "ロッテ",
+      "kind": "現役ドラフト",
+      "name": "廣畑敦也",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 2,
+      "title": "ロッテの右腕がDeNAへ",
+      "detail": "三菱自動車倉敷オーシャンズから2021年ドラフト3位でロッテに入団した右腕。ロッテでの5年間で通算58試合に登板し、1勝3敗1セーブ4ホールド、防御率5.30。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "横浜DeNAベイスターズ",
+          "https://www.baystars.co.jp/news/2026/12/1209_04.php"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "西武",
+      "from": "阪神",
+      "kind": "現役ドラフト",
+      "name": "津田淳哉",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 2,
+      "title": "ファーム優秀選手の右腕が西武へ",
+      "detail": "大阪経済大から2023年ドラフト6位で阪神に入団し、3年目の今季一軍デビュー。一軍9試合で防御率4.35、二軍では38試合で6セーブ、防御率1.99でファーム・リーグ優秀選手賞に選ばれた。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/f6a8a442e0bd2f3052f1f3a004952d0edf9137c3"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "楽天",
+      "from": "広島",
+      "kind": "現役ドラフト",
+      "name": "益田武尚",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 2,
+      "title": "サイドスロー右腕が楽天へ",
+      "detail": "東京ガスから2022年ドラフト3位で広島に入団し、プロ1年目のオフにサイドスローへ転向。今季は自己最多の16試合に登板し、通算38試合で1勝0敗、防御率4.93。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/469d51d2c7db8a8bb728965d8ea2fe1588556cda"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "中日",
+      "from": "オリックス",
+      "kind": "現役ドラフト",
+      "name": "佐藤一磨",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 2,
+      "title": "190cm左腕が中日へ",
+      "detail": "横浜隼人高から2019年育成ドラフト1位でオリックスに入団し、2024年6月に支配下登録。直後の巨人戦で初登板初先発初勝利を挙げた。今季は7試合で防御率9.00、通算15試合で2勝3敗。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/09/post2056120/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "巨人",
+      "from": "楽天",
+      "kind": "現役ドラフト",
+      "name": "小森航大郎",
+      "position": "内野手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 2,
+      "title": "楽天の内野手が巨人へ",
+      "detail": "楽天の内野手が第5回現役ドラフトで巨人から指名され、移籍が決まった。今回の現役ドラフトは12球団が1人ずつ獲得し、2巡目は不成立だった。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/09/post2056120/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ロッテ",
+      "from": "ヤクルト",
+      "kind": "現役ドラフト",
+      "name": "橋本星哉",
+      "position": "捕手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "importance": 2,
+      "title": "ヤクルトの捕手がロッテへ",
+      "detail": "ヤクルトの捕手が第5回現役ドラフトでロッテから指名され、移籍が決まった。今回の12人の中で唯一の捕手。",
+      "sources": [
+        [
+          "NPB公式",
+          "https://c.npb.jp/geneki_draft/2026/"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/09/post2056120/"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "巨人",
       "name": "鈴木大和",
