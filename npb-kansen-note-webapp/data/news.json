@@ -2,6 +2,15 @@
   {
     "id": "n1",
     "teamName": "楽天",
+    "date": "2026-12-09",
+    "playerName": "益田武尚",
+    "headline": "楽天、現役ドラフトで広島の益田武尚投手を獲得",
+    "summary": "第5回現役ドラフトで、楽天は広島から益田武尚投手を指名。一方で小森航大郎内野手は巨人へ移籍することになった。新天地での再出発に注目が集まる。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
+  },
+  {
+    "id": "n2",
+    "teamName": "楽天",
     "date": "2026-12-04",
     "playerName": "水上桂",
     "headline": "楽天・水上桂、広島移籍の太田光へ感謝つづる",
@@ -9,7 +18,7 @@
     "source": "https://www.baseballchannel.jp/npb/304660/"
   },
   {
-    "id": "n2",
+    "id": "n3",
     "teamName": "楽天",
     "date": "2026-12-02",
     "playerName": "堀内謙伍",
@@ -18,16 +27,16 @@
     "source": "https://www.baseballchannel.jp/npb/303947/"
   },
   {
-    "id": "n3",
-    "teamName": "楽天",
-    "date": "2026-12-02",
-    "playerName": "ボイト",
-    "headline": "楽天、助っ人4選手と来季契約　ボイトは肘手術から回復",
-    "summary": "楽天は2日、ウレーニャ、マルテ、ボイト、マッカスカーの外国人4選手と来季の契約を結んだと発表した。ボイトは肘の手術が成功して順調に回復中で、来季への気持ちの高まりを語った。",
-    "source": "https://baseballking.jp/ns/714270/"
+    "id": "n4",
+    "teamName": "日本ハム",
+    "date": "2026-12-09",
+    "playerName": "大竹風雅",
+    "headline": "日本ハム、現役ドラフトでソフトバンクの大竹風雅を指名",
+    "summary": "第5回現役ドラフトで、日本ハムはソフトバンクから大竹風雅投手を獲得した。上川畑大悟内野手は入れ替わるようにソフトバンクへ移籍。両球団で選手が交換される形になった。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n4",
+    "id": "n5",
     "teamName": "日本ハム",
     "date": "2026-12-07",
     "playerName": "長谷川威展",
@@ -36,7 +45,7 @@
     "source": "https://baseballking.jp/ns/714756/"
   },
   {
-    "id": "n5",
+    "id": "n6",
     "teamName": "日本ハム",
     "date": "2026-12-04",
     "playerName": "鶴岡慎也",
@@ -45,16 +54,16 @@
     "source": "https://www.baseballchannel.jp/npb/304671/"
   },
   {
-    "id": "n6",
-    "teamName": "日本ハム",
-    "date": "2026-12-03",
-    "playerName": "淺間大基",
-    "headline": "日本ハムの現役ドラフト候補に淺間大基外野手",
-    "summary": "2021年に自己最多の103安打を放った淺間選手。今季は一軍で打率1割台でしたが、二軍では.356と好成績。環境が変われば復活できると期待されています。",
-    "source": "https://www.baseballchannel.jp/npb/304100/"
+    "id": "n7",
+    "teamName": "ソフトバンク",
+    "date": "2026-12-09",
+    "playerName": "上川畑大悟",
+    "headline": "ソフトバンク、現役ドラフトで日本ハムの上川畑大悟を獲得",
+    "summary": "第5回現役ドラフトで、ソフトバンクは日本ハムから上川畑大悟内野手を指名した。大竹風雅投手は日本ハムへ移籍が決まり、両球団の間で選手が入れ替わった。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n7",
+    "id": "n8",
     "teamName": "ソフトバンク",
     "date": "2026-12-08",
     "playerName": "森下暢仁",
@@ -63,7 +72,7 @@
     "source": "https://baseballking.jp/ns/714018/"
   },
   {
-    "id": "n8",
+    "id": "n9",
     "teamName": "ソフトバンク",
     "date": "2026-12-06",
     "playerName": "秋広優人",
@@ -72,16 +81,16 @@
     "source": "https://www.baseballchannel.jp/npb/304796/"
   },
   {
-    "id": "n9",
-    "teamName": "ソフトバンク",
-    "date": "2026-12-06",
-    "playerName": "木村大成",
-    "headline": "ソフトバンク・木村大成が育成契約へ、背番号167で再起",
-    "summary": "高卒ドラフト3位の左腕が、戦力外通告のあと育成選手として来季契約を結んだ。今季は2軍で27試合に投げ防御率4.54。1軍登板はなく、支配下復帰を目標にする。",
-    "source": "https://www.baseballchannel.jp/npb/304789/"
+    "id": "n10",
+    "teamName": "西武",
+    "date": "2026-12-09",
+    "playerName": "津田淳哉",
+    "headline": "西武、現役ドラフトで阪神の津田淳哉投手を獲得",
+    "summary": "第5回現役ドラフトで、西武は阪神から津田淳哉投手を指名した。一方、山村崇嘉内野手は阪神へ移籍することになり、新しい環境での挑戦が始まる。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n10",
+    "id": "n11",
     "teamName": "西武",
     "date": "2026-12-05",
     "playerName": "松本航",
@@ -90,7 +99,7 @@
     "source": "https://www.baseballchannel.jp/npb/304406/"
   },
   {
-    "id": "n11",
+    "id": "n12",
     "teamName": "西武",
     "date": "2026-12-05",
     "playerName": "青山美夏人",
@@ -99,16 +108,16 @@
     "source": "https://baseballking.jp/ns/714561/"
   },
   {
-    "id": "n12",
-    "teamName": "西武",
-    "date": "2026-12-04",
-    "playerName": "武内夏暉",
-    "headline": "西武・武内夏暉が契約更改、自己最多の11勝",
-    "summary": "武内夏暉投手が来季へ契約更改した。今季は23試合すべてに先発して143回を投げ、11勝8敗、防御率3.27。前年の防御率5.26から立て直し、2年ぶりに規定投球回へ到達した。",
-    "source": "https://www.baseballchannel.jp/npb/304665/"
+    "id": "n13",
+    "teamName": "ロッテ",
+    "date": "2026-12-09",
+    "playerName": "橋本星哉",
+    "headline": "ロッテ、現役ドラフトでヤクルトの橋本星哉捕手を獲得",
+    "summary": "第5回現役ドラフトで、ロッテはヤクルトから橋本星哉捕手を指名した。投手の廣畑敦也はDeNAへ移籍が決まり、捕手陣の層を厚くする補強となった。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n13",
+    "id": "n14",
     "teamName": "ロッテ",
     "date": "2026-12-08",
     "playerName": "落合英二",
@@ -117,7 +126,7 @@
     "source": "https://baseballking.jp/ns/714857/"
   },
   {
-    "id": "n14",
+    "id": "n15",
     "teamName": "ロッテ",
     "date": "2026-12-04",
     "playerName": "小園海斗",
@@ -126,16 +135,16 @@
     "source": "https://www.baseballchannel.jp/npb/304590/"
   },
   {
-    "id": "n15",
-    "teamName": "ロッテ",
-    "date": "2026-12-03",
-    "playerName": "山口航輝",
-    "headline": "山口航輝のサヨナラ賞大賞記念グッズ、4日から販売",
-    "summary": "10月3日のソフトバンク戦で放ったサヨナラ本塁打が「ドラマティック・サヨナラ賞」の年間大賞に。ロッテは12月4日から記念ユニホームなどの受注販売を始めます。",
-    "source": "https://www.baseballchannel.jp/npb/304522/"
+    "id": "n16",
+    "teamName": "オリックス",
+    "date": "2026-12-09",
+    "playerName": "仲地礼亜",
+    "headline": "オリックス、現役ドラフトで中日の仲地礼亜投手を獲得",
+    "summary": "第5回現役ドラフトで、オリックスは中日から仲地礼亜投手を指名した。一方、佐藤一磨投手は中日へ移籍することになり、両球団で投手が入れ替わる形となった。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n16",
+    "id": "n17",
     "teamName": "オリックス",
     "date": "2026-12-08",
     "playerName": "頓宮裕真",
@@ -144,7 +153,7 @@
     "source": "https://baseballking.jp/ns/714881/"
   },
   {
-    "id": "n17",
+    "id": "n18",
     "teamName": "オリックス",
     "date": "2026-12-05",
     "playerName": "才木海翔",
@@ -153,16 +162,16 @@
     "source": "https://www.baseballchannel.jp/npb/304756/"
   },
   {
-    "id": "n18",
-    "teamName": "オリックス",
-    "date": "2026-12-05",
-    "playerName": "田嶋大樹",
-    "headline": "オリックス・田嶋大樹が国内FA権取得も残留",
-    "summary": "田嶋大樹投手が契約更改し、取得した国内FA権を行使せず残留した。球団からは来季も先発ローテーションでと期待された。今季は18試合で2勝5敗、防御率5.89だった。",
-    "source": "https://www.baseballchannel.jp/npb/304752/"
+    "id": "n19",
+    "teamName": "巨人",
+    "date": "2026-12-09",
+    "playerName": "小森航大郎",
+    "headline": "巨人、現役ドラフトで楽天の小森航大郎内野手を獲得",
+    "summary": "第5回現役ドラフトで、巨人は楽天から小森航大郎内野手を指名した。投手の泉圭輔は広島へ移籍が決まり、新天地でのチャンスをつかむ選手が出た。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n19",
+    "id": "n20",
     "teamName": "巨人",
     "date": "2026-12-03",
     "playerName": "浅野翔吾",
@@ -171,7 +180,7 @@
     "source": "https://www.baseballchannel.jp/npb/304481/"
   },
   {
-    "id": "n20",
+    "id": "n21",
     "teamName": "巨人",
     "date": "2026-12-01",
     "playerName": "代木大和",
@@ -180,16 +189,16 @@
     "source": "https://www.baseballchannel.jp/npb/304051/"
   },
   {
-    "id": "n21",
-    "teamName": "巨人",
-    "date": "2026-11-25",
-    "playerName": "竹丸和幸",
-    "headline": "巨人・竹丸和幸がセ・リーグ新人王、球団では2年ぶり",
-    "summary": "竹丸は開幕投手を務めて今季22試合で11勝9敗、防御率3.27、142奪三振。有効投票249票のうち185票を集めました。巨人の新人王は2024年の船迫大雅以来です。",
-    "source": "https://www.baseballchannel.jp/npb/303235/"
+    "id": "n22",
+    "teamName": "阪神",
+    "date": "2026-12-09",
+    "playerName": "山村崇嘉",
+    "headline": "阪神、現役ドラフトで西武の山村崇嘉内野手を獲得",
+    "summary": "第5回現役ドラフトで、阪神は西武から山村崇嘉内野手を指名した。津田淳哉投手は西武へ移籍することになり、内野の競争に新しい顔ぶれが加わる。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n22",
+    "id": "n23",
     "teamName": "阪神",
     "date": "2026-12-07",
     "playerName": "",
@@ -198,7 +207,7 @@
     "source": "https://baseballking.jp/ns/714771/"
   },
   {
-    "id": "n23",
+    "id": "n24",
     "teamName": "阪神",
     "date": "2026-12-05",
     "playerName": "大竹耕太郎",
@@ -207,16 +216,16 @@
     "source": "https://www.baseballchannel.jp/npb/304739/"
   },
   {
-    "id": "n24",
-    "teamName": "阪神",
-    "date": "2026-12-05",
-    "playerName": "福田俊",
-    "headline": "日本ハム退団の福田俊、阪神入りの胸中を告白",
-    "summary": "日本ハムを退団し阪神と育成契約を結んだ福田俊投手が、インスタグラムで8年間への感謝を語った。悔しさは忘れていないとし、背番号125で支配下と一軍復帰を目指す。",
-    "source": "https://www.baseballchannel.jp/npb/304726/"
+    "id": "n25",
+    "teamName": "中日",
+    "date": "2026-12-09",
+    "playerName": "佐藤一磨",
+    "headline": "中日、現役ドラフトでオリックスの佐藤一磨投手を獲得",
+    "summary": "第5回現役ドラフトで、中日はオリックスから佐藤一磨投手を指名した。仲地礼亜投手はオリックスへ移籍が決まり、投手同士の交換となった。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n25",
+    "id": "n26",
     "teamName": "中日",
     "date": "2026-11-29",
     "playerName": "石川昂弥",
@@ -225,7 +234,7 @@
     "source": "https://www.baseballchannel.jp/npb/303654/"
   },
   {
-    "id": "n26",
+    "id": "n27",
     "teamName": "中日",
     "date": "2026-11-29",
     "playerName": "ライアン・ウォード",
@@ -234,16 +243,16 @@
     "source": "https://baseballking.jp/ns/714000/"
   },
   {
-    "id": "n27",
-    "teamName": "中日",
-    "date": "2026-11-28",
-    "playerName": "金丸夢斗",
-    "headline": "中日・金丸夢斗が契約更改、初の規定投球回に到達",
-    "summary": "2年目の今季は25試合に登板して160回2/3を投げ、5勝12敗、防御率2.91。自身初の規定投球回に到達し、先発ローテーションの一角を担いました。",
-    "source": "https://www.baseballchannel.jp/npb/303664/"
+    "id": "n28",
+    "teamName": "DeNA",
+    "date": "2026-12-09",
+    "playerName": "廣畑敦也",
+    "headline": "DeNA、現役ドラフトでロッテの廣畑敦也投手を獲得",
+    "summary": "第5回現役ドラフトで、DeNAはロッテから廣畑敦也投手を指名した。関根大気外野手はヤクルトへ移籍することになり、新たな環境で出番をねらう。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n28",
+    "id": "n29",
     "teamName": "DeNA",
     "date": "2026-12-08",
     "playerName": "伊藤光",
@@ -252,7 +261,7 @@
     "source": "https://baseballking.jp/ns/714818/"
   },
   {
-    "id": "n29",
+    "id": "n30",
     "teamName": "DeNA",
     "date": "2026-12-05",
     "playerName": "森敬斗",
@@ -261,16 +270,16 @@
     "source": "https://www.baseballchannel.jp/npb/303420/"
   },
   {
-    "id": "n30",
-    "teamName": "DeNA",
-    "date": "2026-12-01",
-    "playerName": "松本凌人",
-    "headline": "DeNAの現役ドラフト候補に松本凌人投手",
-    "summary": "ベースボールチャンネルが現役ドラフトの注目選手として、DeNAのサイド右腕・松本凌人投手を紹介。今季一軍13登板で防御率3.27、二軍では防御率0.92だった。",
-    "source": "https://www.baseballchannel.jp/npb/302858/"
+    "id": "n31",
+    "teamName": "広島",
+    "date": "2026-12-09",
+    "playerName": "泉圭輔",
+    "headline": "広島、現役ドラフトで巨人の泉圭輔投手を獲得",
+    "summary": "第5回現役ドラフトで、広島は巨人から泉圭輔投手を指名した。一方、益田武尚投手は楽天へ移籍が決まり、投手陣の顔ぶれが入れ替わった。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n31",
+    "id": "n32",
     "teamName": "広島",
     "date": "2026-12-04",
     "playerName": "床田寛樹",
@@ -279,7 +288,7 @@
     "source": "https://www.baseballchannel.jp/npb/304659/"
   },
   {
-    "id": "n32",
+    "id": "n33",
     "teamName": "広島",
     "date": "2026-12-03",
     "playerName": "末包昇大",
@@ -288,16 +297,16 @@
     "source": "https://www.baseballchannel.jp/npb/304334/"
   },
   {
-    "id": "n33",
-    "teamName": "広島",
-    "date": "2026-12-01",
-    "playerName": "大瀬良大地",
-    "headline": "広島・大瀬良大地が契約更改、来季はリリーフで勝負",
-    "summary": "通算97勝の大瀬良大地投手が契約更改。年俸は2割強のダウン。今季は肘の手術から復帰し18登板で3勝、防御率4.43。来季は救援での起用が見込まれる。",
-    "source": "https://www.baseballchannel.jp/npb/303969/"
+    "id": "n34",
+    "teamName": "ヤクルト",
+    "date": "2026-12-09",
+    "playerName": "関根大気",
+    "headline": "ヤクルト、現役ドラフトでDeNAの関根大気外野手を獲得",
+    "summary": "第5回現役ドラフトで、ヤクルトはDeNAから関根大気外野手を指名した。橋本星哉捕手はロッテへ移籍することになり、外野の戦力を補う形となった。",
+    "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n34",
+    "id": "n35",
     "teamName": "ヤクルト",
     "date": "2026-12-07",
     "playerName": "山田哲人",
@@ -306,21 +315,12 @@
     "source": "https://www.baseballchannel.jp/npb/304904/"
   },
   {
-    "id": "n35",
+    "id": "n36",
     "teamName": "ヤクルト",
     "date": "2026-12-05",
     "playerName": "丸山翔大",
     "headline": "ヤクルト・丸山翔大が契約更改、自己最多40試合登板",
     "summary": "丸山翔大投手が来季へ契約更改した。今季は救援で自己最多の40試合に登板し、0勝2敗7ホールド、防御率3.71。「ここがむしろスタート」と、さらなる飛躍を誓った。",
     "source": "https://www.baseballchannel.jp/npb/304724/"
-  },
-  {
-    "id": "n36",
-    "teamName": "ヤクルト",
-    "date": "2026-12-04",
-    "playerName": "丸山和郁",
-    "headline": "ヤクルト・丸山和郁が契約更改、打率.328も故障に泣く",
-    "summary": "丸山和郁外野手が契約更改した。5月1日のDeNA戦でサイクル安打を達成し、打率.328と好成績だったが、故障で出場は54試合。来季は全試合出場を目標にしている。",
-    "source": "https://www.baseballchannel.jp/npb/304690/"
   }
 ]
