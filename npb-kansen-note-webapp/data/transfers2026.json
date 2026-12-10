@@ -1,8 +1,30 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "三塚琉生",
+      "position": "外野手",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-10",
+      "importance": 2,
+      "ikusei": true,
+      "title": "左の大砲候補が育成で再契約",
+      "detail": "2022年育成ドラフト6位で入団。昨季は二軍で打率.318・9本塁打を記録し支配下登録をつかんだが、今季は一軍出場なし。10月に自由契約となり、育成選手として再契約して支配下復帰を目指す。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://news.yahoo.co.jp/articles/a93ec86d194edb10f012a56d0add422de4ddb0a3"
+        ],
+        [
+          "スポーツ報知",
+          "https://news.yahoo.co.jp/articles/bbc9854afa17dbf68ac94a0d5722f342f7c3fbc5"
+        ]
+      ]
+    },
     {
       "type": "move",
       "team": "オリックス",
