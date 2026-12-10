@@ -4,6 +4,42 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "retire",
+      "team": "楽天",
+      "name": "前田銀治",
+      "position": "外野手",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-10",
+      "importance": 2,
+      "ikusei": true,
+      "title": "現役引退、アカデミーコーチへ",
+      "detail": "三島南高から2021年ドラフト3位で入団。5年間で一軍出場はなく、今季2度目の戦力外通告を受けた。現役続行を探った末に引退を決め、楽天アカデミーのコーチとして新たな道を歩む。",
+      "sources": [
+        [
+          "高校野球ドットコム",
+          "https://www.hb-nippon.com/articles/19526"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "巨人",
+      "name": "石田隼都",
+      "position": "投手",
+      "date": "2026-09-30",
+      "addedAt": "2026-12-10",
+      "importance": 2,
+      "ikusei": true,
+      "title": "センバツV左腕が23歳で引退",
+      "detail": "東海大相模で2021年センバツ優勝投手となり、同年ドラフト4位で入団。2024年に左肘を手術し育成で再契約したが痛みが続き、一軍登板のないまま23歳で現役を退く決断をした。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/292820/"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "巨人",
       "name": "三塚琉生",
