@@ -4,6 +4,28 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "retire",
+      "team": "オリックス",
+      "name": "香月一也",
+      "position": "内野手",
+      "date": "2026-10-05",
+      "addedAt": "2026-12-10",
+      "importance": 2,
+      "ikusei": true,
+      "title": "2度目の戦力外で現役引退",
+      "detail": "大阪桐蔭高で甲子園優勝、2014年ドラフト5位でロッテ入団。巨人を経て2024年から育成でオリックスに在籍。10月5日に育成契約を結ばないと通告され「現役はもうやり切りました」と引退を決めた。",
+      "sources": [
+        [
+          "BASEBALL KING",
+          "https://baseballking.jp/ns/709000/"
+        ],
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/301212/4/"
+        ]
+      ]
+    },
+    {
       "type": "leave",
       "team": "西武",
       "name": "ロニー・オリバー",
