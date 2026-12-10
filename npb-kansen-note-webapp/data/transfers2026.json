@@ -4,6 +4,24 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "leave",
+      "team": "西武",
+      "name": "ロニー・オリバー",
+      "position": "投手",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成右腕が1年で退団",
+      "detail": "ドミニカ共和国出身の22歳右腕。昨年12月に育成選手として西武に加入したが、今季はファームでも登板がなかった。球団は来季の契約を結ばないことを本人に伝えたと発表した。",
+      "sources": [
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/baseball/2026/12/10/0021122038.shtml"
+        ]
+      ]
+    },
+    {
       "type": "retire",
       "team": "楽天",
       "name": "前田銀治",
