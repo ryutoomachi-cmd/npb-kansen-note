@@ -1,8 +1,49 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "楽天",
+      "from": "ロッテ",
+      "kind": "新加入",
+      "name": "ネフタリ・ソト",
+      "position": "内野手",
+      "date": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "importance": 3,
+      "title": "2度の本塁打王ソトが楽天へ",
+      "detail": "DeNAで2018・19年に本塁打王を獲得した大砲。ロッテで3年プレーし今オフ自由契約に。NPB通算212本塁打。ロッテ時代の指揮官・吉井監督のもとで再びプレーする。",
+      "sources": [
+        [
+          "デイリースポーツ",
+          "https://daily.co.jp/baseball/2026/12/11/0021125697.shtml"
+        ],
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305696/"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "日本ハム",
+      "name": "藤田大清",
+      "position": "外野手",
+      "date": "2026-10-05",
+      "addedAt": "2026-12-11",
+      "importance": 1,
+      "ikusei": true,
+      "title": "22歳で現役引退",
+      "detail": "花咲徳栄高から2022年育成ドラフト1位で入団。けがに苦しみ一軍出場はなく、今季は二軍4試合の出場にとどまった。10月5日に来季契約を結ばないと通告され、現役引退を決めた。",
+      "sources": [
+        [
+          "道新スポーツ",
+          "https://www.doshinsports.com/article_detail/id=26900"
+        ]
+      ]
+    },
     {
       "type": "retire",
       "team": "オリックス",
