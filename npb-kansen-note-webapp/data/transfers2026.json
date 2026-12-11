@@ -5,6 +5,51 @@
   "items": [
     {
       "type": "move",
+      "team": "オリックス",
+      "name": "カイル・ニコラス",
+      "position": "投手",
+      "kind": "新加入",
+      "date": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "importance": 3,
+      "title": "160キロ超の救援右腕が加入",
+      "detail": "前所属はレッズ。メジャー通算93試合すべて救援で12ホールド、防御率4.96。193cmの27歳右腕で、背番号は45。来季は中継ぎでの起用が見込まれる。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305749/"
+        ],
+        [
+          "BASEBALL KING",
+          "https://baseballking.jp/ns/715108/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "オリックス",
+      "name": "レアンドロ・ピネダ",
+      "position": "外野手",
+      "kind": "新加入",
+      "ikusei": true,
+      "date": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "importance": 2,
+      "title": "3A打率.329の外野手が育成で加入",
+      "detail": "ベネズエラ出身の24歳で左投げ左打ち。前所属はナショナルズ傘下で、今季3Aで45試合に出て打率.329、12本塁打。育成契約で背番号は130。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305749/"
+        ],
+        [
+          "BASEBALL KING",
+          "https://baseballking.jp/ns/715108/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "ソフトバンク",
       "from": "オリックス",
       "kind": "育成契約",
