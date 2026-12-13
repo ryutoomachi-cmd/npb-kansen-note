@@ -4,6 +4,28 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "DeNA",
+      "name": "カルロス・ヘルナンデス",
+      "position": "投手",
+      "kind": "新加入",
+      "date": "2026-12-13",
+      "addedAt": "2026-12-13",
+      "importance": 3,
+      "title": "メジャー193登板の大型右腕が加入",
+      "detail": "前所属はガーディアンズ。ベネズエラ出身の29歳で193cm・115kg。2020年にロイヤルズでデビューし、メジャー通算7年で193試合8勝19敗、防御率5.14。2023年WBCベネズエラ代表。背番号は49。",
+      "sources": [
+        [
+          "ベースボールチャンネル（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/f483561dfc300360e085c9d238e683679f2c2dd7"
+        ],
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/9bca55411c35d9a4124248a4cf58e1b753c120d1"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "西武",
       "name": "川下将勲",
