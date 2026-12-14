@@ -2,6 +2,15 @@
   {
     "id": "n1",
     "teamName": "楽天",
+    "date": "2026-12-10",
+    "playerName": "荘司康誠",
+    "headline": "楽天・荘司康誠が契約更改、来季は沢村賞が目標",
+    "summary": "パ・リーグで最多奪三振のタイトルを獲得した荘司康誠投手が、推定で3500万円アップの年俸7500万円で更改。来季の目標に「沢村賞」を掲げ、さらなる飛躍を誓った。",
+    "source": "https://news.web.nhk/newsweb/na/nd-20261210de89563"
+  },
+  {
+    "id": "n2",
+    "teamName": "楽天",
     "date": "2026-12-09",
     "playerName": "益田武尚",
     "headline": "楽天、現役ドラフトで広島の益田武尚投手を獲得",
@@ -9,22 +18,13 @@
     "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n2",
+    "id": "n3",
     "teamName": "楽天",
     "date": "2026-12-04",
     "playerName": "水上桂",
     "headline": "楽天・水上桂、広島移籍の太田光へ感謝つづる",
     "summary": "育成捕手の水上桂選手が3日にインスタグラムを更新し、国内FA権で広島へ移った太田光捕手に7年間の感謝を伝えた。来季は交流戦で対戦できるよう頑張ると誓っている。",
     "source": "https://www.baseballchannel.jp/npb/304660/"
-  },
-  {
-    "id": "n3",
-    "teamName": "楽天",
-    "date": "2026-12-02",
-    "playerName": "堀内謙伍",
-    "headline": "楽天の現役ドラフト候補に堀内謙伍捕手",
-    "summary": "今季は49試合で打率.184と伸び悩んだ堀内捕手。甲斐拓也選手の加入やドラフト1位・渡部海選手の指名で捕手の競争が厳しくなり、現役ドラフトの候補として取り上げられました。",
-    "source": "https://www.baseballchannel.jp/npb/303947/"
   },
   {
     "id": "n4",
