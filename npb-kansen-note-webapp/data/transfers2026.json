@@ -4,6 +4,24 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "DeNA",
+      "name": "ネルソン・ベラスケス",
+      "position": "外野手",
+      "kind": "新加入",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-14",
+      "importance": 3,
+      "title": "元アストロズの右の強打者が加入",
+      "detail": "前所属はアストロズ。プエルトリコ出身の27歳の外野手で、メジャー通算37本塁打。背番号は50。前日のヘルナンデス投手に続き、今オフ2人目の外国人補強となる。",
+      "sources": [
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/fa25e44e1b48a7e8224b86f33fa280bd28ff7eb8"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "オリックス",
       "name": "河野聡太",
