@@ -4,6 +4,32 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "河野聡太",
+      "position": "内野手",
+      "date": "2026-12-13",
+      "addedAt": "2026-12-14",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成4年目へ、改めて育成契約",
+      "detail": "2023年育成ドラフト5位で愛媛から入団した内野手。育成3年を終えて一度自由契約となり、改めて育成契約を結んだ。今季は二軍で自己最多82試合に出て二塁・遊撃・三塁を守り、来季のテーマに「鈍感力」を掲げた。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305934/"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/ff068784e8b098e683fd225a7b4af6f4bdc636e0"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
       "type": "retire",
       "team": "阪神",
       "name": "島田海吏",
