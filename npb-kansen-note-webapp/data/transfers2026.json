@@ -1,8 +1,62 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "free",
+      "team": "西武",
+      "name": "ロニー・オリバー",
+      "position": "投手",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成選手の自由契約を公示",
+      "detail": "ドミニカ共和国出身の育成右腕。12月10日に球団が来季の契約を結ばないと発表しており、12月14日にNPBが育成選手の自由契約選手として正式に公示した。",
+      "sources": [
+        [
+          "NPB公式（育成選手 自由契約選手）",
+          "https://npb.jp/announcement/2026/pndev_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "西武",
+      "name": "チャッゼ・フレッド",
+      "position": "投手",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成選手の自由契約を公示",
+      "detail": "西武の育成投手。11月に球団から来季の契約を結ばないことが伝えられており、12月14日にNPBが育成選手の自由契約選手として正式に公示した。",
+      "sources": [
+        [
+          "NPB公式（育成選手 自由契約選手）",
+          "https://npb.jp/announcement/2026/pndev_released.html"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "西武",
+      "name": "カルロス・トーバー",
+      "position": "外野手",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成選手の自由契約を公示",
+      "detail": "西武の育成外野手。11月に球団から来季の契約を結ばないことが伝えられており、12月14日にNPBが育成選手の自由契約選手として正式に公示した。",
+      "sources": [
+        [
+          "NPB公式（育成選手 自由契約選手）",
+          "https://npb.jp/announcement/2026/pndev_released.html"
+        ]
+      ]
+    },
     {
       "type": "stay",
       "team": "広島",
