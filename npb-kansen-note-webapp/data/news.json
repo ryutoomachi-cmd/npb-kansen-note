@@ -245,6 +245,15 @@
   {
     "id": "n28",
     "teamName": "DeNA",
+    "date": "2026-12-10",
+    "playerName": "東克樹",
+    "headline": "DeNA・東克樹が4年総額20億円規模で契約更改",
+    "summary": "DeNAのエース左腕・東克樹投手が、推定年俸4億円に出来高を加えた4年総額20億円規模で契約を更改した。左投手では球団史上初となる4年連続の2桁勝利を挙げた実績が評価された。",
+    "source": "https://news.web.nhk/newsweb/na/nd-20261210de89806"
+  },
+  {
+    "id": "n29",
+    "teamName": "DeNA",
     "date": "2026-12-09",
     "playerName": "廣畑敦也",
     "headline": "DeNA、現役ドラフトでロッテの廣畑敦也投手を獲得",
@@ -252,22 +261,13 @@
     "source": "https://www.baseballchannel.jp/npb/305209/"
   },
   {
-    "id": "n29",
+    "id": "n30",
     "teamName": "DeNA",
     "date": "2026-12-08",
     "playerName": "伊藤光",
     "headline": "DeNA、伊藤光氏が二軍野手育成コーチ補佐に就任",
     "summary": "DeNAは8日、伊藤光氏とコーチ契約を結んだと発表した。担当は二軍野手育成コーチ補佐で背番号は92。今季は楽天で22試合に出場し、戦力外通告を受けていた。",
     "source": "https://baseballking.jp/ns/714818/"
-  },
-  {
-    "id": "n30",
-    "teamName": "DeNA",
-    "date": "2026-12-05",
-    "playerName": "森敬斗",
-    "headline": "DeNAの現役ドラフト注目選手に森敬斗、外野へ転向",
-    "summary": "ドラフト1位で入団した内野手の森敬斗が注目選手として紹介された。今季は開幕から2軍で外野へコンバートされ、1軍出場は3試合。環境が変われば飛躍の可能性があるという。",
-    "source": "https://www.baseballchannel.jp/npb/303420/"
   },
   {
     "id": "n31",
