@@ -4,6 +4,50 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "DeNA",
+      "name": "大貫晋一",
+      "position": "投手",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-16",
+      "importance": 3,
+      "ikusei": true,
+      "title": "2桁勝利2度の右腕が育成で再契約",
+      "detail": "2020年に10勝、2022年に11勝を挙げた先発右腕。昨年10月の右肩手術の影響で今季は一軍登板がなく戦力外通告を受けていたが、背番号116の育成選手として再契約した。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/16/post2060689/"
+        ],
+        [
+          "日刊スポーツ（Infoseekニュース）",
+          "https://news.infoseek.co.jp/article/nikkansports_202612160001092/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "DeNA",
+      "name": "オースティン・コックス",
+      "position": "投手",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-16",
+      "importance": 2,
+      "ikusei": true,
+      "title": "途中退団の左腕と育成で再契約",
+      "detail": "来日1年目の今季は先発2試合で1勝、防御率3.00。5月に左ひじの手術を受けてシーズン途中に退団していたが、来季の育成選手契約で合意。背番号は042。退団した外国人選手との再契約は珍しい。",
+      "sources": [
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/1fb12b7ff2d0d26e102a3207362b2995b7b5543b"
+        ],
+        [
+          "ベースボールキング（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/952a5f5776bb4107b44edbbf1f12f42e30688a09"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "team": "広島",
       "name": "ヤンキエル・フェルナンデス",
