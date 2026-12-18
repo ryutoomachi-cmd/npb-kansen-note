@@ -1,8 +1,31 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "ソフトバンク",
+      "from": "巨人",
+      "name": "フォレスト・ウィットリー",
+      "position": "投手",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-18",
+      "importance": 3,
+      "kind": "新加入",
+      "title": "巨人自由契約の2m右腕が入団",
+      "detail": "来日1年目の今季は巨人で先発14試合に投げ3勝4敗、防御率2.31。後半戦は上半身の不調で離脱し、12月2日に自由契約となっていた。ソフトバンクが18日に獲得を発表、背番号は32。森下暢仁に続く先発補強となる。",
+      "sources": [
+        [
+          "東スポWEB",
+          "https://www.tokyo-sports.co.jp/articles/-/413653"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/18/post2053651/"
+        ]
+      ]
+    },
     {
       "type": "retire",
       "team": "ソフトバンク",
