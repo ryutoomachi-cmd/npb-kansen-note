@@ -1,8 +1,26 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "松浦慶斗",
+      "position": "投手",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-19",
+      "importance": 2,
+      "title": "自由契約から育成で再契約",
+      "detail": "2021年ドラフト7位で日本ハムに入団し、昨年の現役ドラフトで巨人へ。今季は1軍登板なしで10月に自由契約となったが、18日に育成選手として再契約した。背番号は050。来季は支配下への復帰を目指す。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/68b47fc6ebc153531d8b6a70c543a9a2d11bec8f"
+        ]
+      ],
+      "ikusei": true
+    },
     {
       "type": "retire",
       "team": "巨人",
