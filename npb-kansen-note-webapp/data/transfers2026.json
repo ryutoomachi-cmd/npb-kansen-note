@@ -1,8 +1,29 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "retire",
+      "team": "ヤクルト",
+      "name": "茂木栄五郎",
+      "position": "内野手",
+      "date": "2026-12-20",
+      "addedAt": "2026-12-20",
+      "importance": 4,
+      "title": "元楽天主将が現役引退を決断",
+      "detail": "2015年ドラフト3位で楽天に入団し、主将も務めた。24年オフにFAでヤクルトへ移ったが、左ひざの手術の影響もあり今季は24試合の出場にとどまり、10月に戦力外通告。オファーが届かず、20日に引退を明かした。通算858試合、80本塁打。",
+      "sources": [
+        [
+          "サンケイスポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/1d51d7e4a05c4e704d94e65b1aba207abd5839a5"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/194f590e1720271e382632f548d86a6d44a74d1b"
+        ]
+      ]
+    },
     {
       "type": "stay",
       "team": "巨人",
