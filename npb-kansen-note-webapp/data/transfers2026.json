@@ -4,6 +4,28 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "巨人",
+      "name": "宇都宮葵星",
+      "position": "内野手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-22",
+      "importance": 2,
+      "title": "左ひざ手術の俊足内野手が育成再契約",
+      "detail": "22日の契約更改で育成選手として再契約。今季は開幕前に支配下登録され、4月4日にプロ初安打を記録したが、同21日の試合で左ひざを負傷。11月に靱帯の再建手術を受け、来年夏ごろの復帰をめざす。",
+      "sources": [
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/78f5d50a6c220f27b6bbe6c893a4e7e45e39c74b"
+        ],
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/7baa132044aaf4efc2158ac0fba717f9ac4917ce"
+        ]
+      ],
+      "ikusei": true
+    },
+    {
       "type": "move",
       "team": "ハヤテ",
       "from": "ヤクルト",
