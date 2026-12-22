@@ -4,6 +4,89 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "阪神",
+      "kind": "新加入",
+      "name": "マット・ウォルナー",
+      "position": "外野手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-22",
+      "importance": 4,
+      "title": "メジャー通算55発の左の大砲が加入",
+      "detail": "前ツインズの29歳、193センチの右投げ左打ち。2025年は自己最多の22本塁打を放ったが、今季は34試合で4本塁打、打率.167だった。佐藤輝明が抜けた打線の長打力として期待される。",
+      "sources": [
+        [
+          "ベースボールキング",
+          "https://baseballking.jp/ns/748622/"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/22/post2063054/"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/54ad9c34829a998eddadb98cb5aaf29a173b5ce4"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "ヤクルト",
+      "name": "長谷川宙輝",
+      "position": "投手",
+      "date": "2026-10-06",
+      "addedAt": "2026-12-22",
+      "importance": 2,
+      "title": "戦力外の左腕が現役引退を表明",
+      "detail": "2016年育成ドラフト2位でソフトバンクに入団し、2020年にヤクルトへ移って支配下契約をつかんだ。プロ10年間の一軍成績は73試合で3勝2敗9ホールド。9月29日に戦力外通告を受けていた。",
+      "sources": [
+        [
+          "週刊ベースボールONLINE（選手名鑑）",
+          "https://sp.baseball.findfriends.jp/player/19980056/"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "西武",
+      "name": "奥村光一",
+      "position": "外野手",
+      "date": "2026-10-01",
+      "addedAt": "2026-12-22",
+      "importance": 2,
+      "ikusei": true,
+      "title": "引退し、競輪選手への転向をめざす",
+      "detail": "2023年育成ドラフト6位で入団し、翌年6月に支配下登録されて一軍も経験した。戦力外通告を受けて引退を決め、競輪の道へ。11月28日のファン感謝イベントで、ファンに別れのあいさつをした。",
+      "sources": [
+        [
+          "パ・リーグ.com",
+          "https://pacificleague.com/news/2026/11/10057497"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/11/11/post2043793/"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "巨人",
+      "name": "森本哲星",
+      "position": "投手",
+      "date": "2026-09-30",
+      "addedAt": "2026-12-22",
+      "importance": 1,
+      "ikusei": true,
+      "title": "市船橋で甲子園出場の左腕が引退",
+      "detail": "双子の兄とともに市船橋高で2022年夏の甲子園に出場し、同年の育成ドラフト9位で入団。左肩の痛みに苦しんで球速が落ち、9月30日に戦力外通告を受けて引退を表明した。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/773a515f83e959c571afe1d6004b53e1fa355069"
+        ]
+      ]
+    },
+    {
       "type": "stay",
       "team": "巨人",
       "name": "宇都宮葵星",
