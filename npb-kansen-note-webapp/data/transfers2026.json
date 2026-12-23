@@ -5,6 +5,94 @@
   "items": [
     {
       "type": "move",
+      "team": "阪神",
+      "kind": "新加入",
+      "name": "エリック・パルジーニョ",
+      "position": "投手",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-23",
+      "importance": 2,
+      "ikusei": true,
+      "title": "WBCブラジル代表右腕と育成契約",
+      "detail": "今年3月のWBCでブラジル代表に選ばれた25歳の右腕。テスト生として参加した秋の安芸キャンプでは、藤川監督がナックルカーブに興味を示していた。背番号は136。",
+      "sources": [
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/tigers/2026/12/23/0021164635.shtml"
+        ],
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0f2b1390e7d10927d648dd61508832bcc9511839"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "阪神",
+      "kind": "新加入",
+      "name": "ジョニー・ヒメネス",
+      "position": "投手",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-23",
+      "importance": 2,
+      "ikusei": true,
+      "title": "196センチ右腕と育成契約",
+      "detail": "ドミニカ共和国出身の23歳で、身長196センチの長身右腕。マイナー通算17勝。秋の安芸キャンプにテスト生として参加し、来季の育成契約をつかんだ。背番号は138。",
+      "sources": [
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/tigers/2026/12/23/0021164635.shtml"
+        ],
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0f2b1390e7d10927d648dd61508832bcc9511839"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "阪神",
+      "kind": "新加入",
+      "name": "ネルフリ・パヤノ",
+      "position": "投手",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-23",
+      "importance": 2,
+      "ikusei": true,
+      "title": "22歳のドミニカ右腕と育成契約",
+      "detail": "ドミニカ共和国出身の22歳右腕で、マイナー通算5勝。パルジーニョ、ヒメネスとともに秋の安芸キャンプでテストを受け、来季の育成契約を結んだ。背番号は139。",
+      "sources": [
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/tigers/2026/12/23/0021164635.shtml"
+        ],
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0f2b1390e7d10927d648dd61508832bcc9511839"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "マヤグエス",
+      "from": "ヤクルト",
+      "kind": "新加入",
+      "name": "田口麗斗",
+      "position": "投手",
+      "date": "2026-10-02",
+      "addedAt": "2026-12-23",
+      "importance": 3,
+      "title": "プエルトリコの冬季リーグに参加",
+      "detail": "プエルトリコのウインターリーグに参加するインディオス・デ・マヤグエスが、日本時間10月2日に契約を発表した。ヤクルトの戦力外通告から3日後の決定。昨オフも同球団で6試合に先発していた。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/10/02/post2025113/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "ボーエル",
       "from": "DeNA",
       "kind": "新加入",
