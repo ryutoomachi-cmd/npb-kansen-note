@@ -5,6 +5,29 @@
   "items": [
     {
       "type": "move",
+      "team": "ボーエル",
+      "from": "DeNA",
+      "kind": "新加入",
+      "name": "佐々木千隼",
+      "position": "投手",
+      "date": "2026-11-01",
+      "addedAt": "2026-12-23",
+      "importance": 3,
+      "title": "元ドラ1右腕がニカラグアへ",
+      "detail": "中米ニカラグアの冬季リーグに参加するインディオス・デル・ボーエルが、公式インスタグラムで加入を発表した。2016年ドラフト1位でロッテに入り、DeNAを9月に戦力外。今季は1軍5試合で防御率0.00だった。",
+      "sources": [
+        [
+          "ベースボールチャンネル（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/9f64664b0067ff93f270ee2cd4ef9704dc4371db"
+        ],
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/f1ff755e3ad2907119021e2053a816cafd0ba72d"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "カニェロス",
       "from": "日本ハム",
       "kind": "新加入",
