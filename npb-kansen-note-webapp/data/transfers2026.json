@@ -5,6 +5,98 @@
   "items": [
     {
       "type": "move",
+      "team": "ナショナルズ",
+      "from": "広島",
+      "kind": "新加入",
+      "name": "テイラー・ハーン",
+      "position": "投手",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-23",
+      "importance": 4,
+      "title": "ナショナルズでメジャー復帰",
+      "detail": "2015年のドラフトで指名を受けた古巣と1年契約。報道では年俸250万ドルで、2028年は球団が選べる契約。広島では3年間で127試合に投げ、64ホールド、11セーブ、防御率2.23と中継ぎを支えた。",
+      "sources": [
+        [
+          "ナショナルズ公式（移籍記録）",
+          "https://www.mlb.com/nationals/roster/transactions/2026/12"
+        ],
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/1b3b44b85995fd0cb598e8c5676978bce89d185b"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "レッドソックス",
+      "from": "ヤクルト",
+      "kind": "新加入",
+      "name": "ナッシュ・ウォルターズ",
+      "position": "投手",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-23",
+      "importance": 3,
+      "title": "レッドソックスとマイナー契約",
+      "detail": "中日、ヤクルトで2年間プレーした29歳の右腕が、3年ぶりに米球界へ戻る。今季はヤクルトで先発と救援の両方を務め、24試合で3勝5敗5セーブ、防御率4.76だった。",
+      "sources": [
+        [
+          "レッドソックス公式（移籍記録）",
+          "https://www.mlb.com/redsox/roster/transactions/2026/12"
+        ],
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/20d71946d0ad4aaadefbb6f6f884b55a723acc57"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ブルージェイズ",
+      "from": "日本ハム",
+      "kind": "新加入",
+      "name": "ロドルフォ・カストロ",
+      "position": "内野手",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-23",
+      "importance": 3,
+      "title": "ブルージェイズとマイナー契約",
+      "detail": "メジャー通算194試合で22本塁打の27歳。日本ハムでは71試合で打率.215、8本塁打だった。日本ハム入りの前にも契約していた球団で、来春のメジャーキャンプにも招待されると報じられている。",
+      "sources": [
+        [
+          "ブルージェイズ公式（移籍記録）",
+          "https://www.mlb.com/bluejays/roster/transactions/2026/12"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/17/post2060944/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "パドレス",
+      "from": "日本ハム",
+      "kind": "新加入",
+      "name": "サウリン・ラオ",
+      "position": "投手",
+      "date": "2026-11-25",
+      "addedAt": "2026-12-23",
+      "importance": 2,
+      "title": "パドレスとマイナー契約",
+      "detail": "内野手から投手に転向した27歳の右腕。日本ハムでは1軍3試合の登板にとどまったが、母国ドミニカ共和国のウインターリーグで好投していた。春季キャンプへの招待も付くと報じられている。",
+      "sources": [
+        [
+          "パドレス公式（移籍記録）",
+          "https://www.mlb.com/padres/roster/transactions/2026/11"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/11/24/post2049471/"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "阪神",
       "kind": "新加入",
       "name": "エリック・パルジーニョ",
