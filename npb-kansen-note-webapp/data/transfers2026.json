@@ -5,6 +5,69 @@
   "items": [
     {
       "type": "move",
+      "team": "カニェロス",
+      "from": "日本ハム",
+      "kind": "新加入",
+      "name": "松岡洸希",
+      "position": "投手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-23",
+      "importance": 2,
+      "title": "メキシコの冬季リーグに参戦",
+      "detail": "メキシカン・ウインターリーグのカニェロスが加入を発表した。2019年ドラフト3位で西武に入り、現役ドラフトで日本ハムへ移った26歳右腕。この10月に自身3度目の戦力外通告を受けていた。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/22/post2062678/"
+        ],
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/d78f6ed1811b32dfa58682a603b7513d3f05dd51"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ロイヤルズ",
+      "from": "阪神",
+      "kind": "新加入",
+      "name": "キャム・ディベイニー",
+      "position": "内野手",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-23",
+      "importance": 3,
+      "title": "ロイヤルズとマイナー契約",
+      "detail": "ロイヤルズの育成部門が公式Xでマイナー契約を発表した。29歳の内野手で、阪神では1軍10試合で1安打、打率.071と苦しみ、11月に自由契約となっていた。昇格すれば2年ぶりのメジャー復帰となる。",
+      "sources": [
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/b92732443a83462377a86abf1b75d5a47ad07492"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/f8e92ce2ef7f25a6847f4eb8a2bda82479b7fb95"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "中日",
+      "name": "尾田剛樹",
+      "position": "外野手",
+      "date": "2026-11-24",
+      "addedAt": "2026-12-23",
+      "importance": 2,
+      "title": "戦力外の外野手が現役引退",
+      "detail": "9月に戦力外通告を受けた外野手。11月23日、ナゴヤ球場で先輩野手の練習を手伝った際、中日スポーツの取材に現役引退を決めたことを明かした。第二の人生に向けて就職活動を始めている。",
+      "sources": [
+        [
+          "中日スポーツ",
+          "https://sp.chunichi.co.jp/dra/news/rss/dragonsban_rss_detail.php?id=1343815"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "サムスン",
       "from": "巨人",
       "kind": "新加入",
