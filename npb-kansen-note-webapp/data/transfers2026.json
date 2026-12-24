@@ -4,6 +4,93 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "retire",
+      "team": "阪神",
+      "name": "豊田寛",
+      "position": "外野手",
+      "date": "2026-12-24",
+      "addedAt": "2026-12-24",
+      "importance": 3,
+      "title": "代打で活躍、引退し球団広報に",
+      "detail": "球団が24日に職員人事を発表し、総務本部広報部への配属が決まった。昨季は代打で20打数7安打と活躍したが、今年2月のキャンプで左手に死球を受けて骨折し、戦力外に。社会人チームの誘いを断り、引退を選んだ。",
+      "sources": [
+        [
+          "日刊スポーツ",
+          "https://www.nikkansports.com/baseball/news/202612240001243.html"
+        ],
+        [
+          "日刊スポーツ・プレミアム",
+          "https://www.nikkansports.com/premium/baseball/news/202612220001392.html"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "長水啓眞",
+      "position": "投手",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "腰の手術を越え、育成で再契約",
+      "detail": "京都国際高から2023年育成ドラフト8位で入団した左腕。今季は3月18日の広島戦で二軍公式戦に初登板したが、4月に腰を手術した。自由契約を経て改めて育成契約を結び、来季は4年目で支配下をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "西スポWEB OTTO!",
+          "https://nishispo.nishinippon.co.jp/article/1006292"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "内野海斗",
+      "position": "投手",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成5年目へ、改めて再契約",
+      "detail": "2022年育成ドラフト4位で、広島・武田高から入団した福岡市出身の右腕。身長187センチの大型投手で、自由契約を経て改めて育成契約を結んだ。来季は5年目。まだ手にしていない支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "NPB公式サイト 選手情報",
+          "https://npb.jp/bis/players/71375157.html"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "飛田悠成",
+      "position": "投手",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成5年目へ、改めて再契約",
+      "detail": "2022年育成ドラフト12位で、横浜市立金沢高から入団した右腕。内野手として指名され、プロでは投手として歩んできた。自由契約を経て改めて育成契約を結び、来季は5年目で支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "NPB公式サイト 選手情報",
+          "https://npb.jp/bis/players/31235157.html"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "team": "レンジャーズ",
       "from": "ヤクルト",
