@@ -5,6 +5,139 @@
   "items": [
     {
       "type": "move",
+      "team": "レンジャーズ",
+      "from": "ヤクルト",
+      "kind": "新加入",
+      "name": "田口麗斗",
+      "position": "投手",
+      "date": "2026-12-24",
+      "addedAt": "2026-12-24",
+      "importance": 4,
+      "title": "レンジャーズとマイナー契約",
+      "detail": "冬季リーグで所属するプエルトリコのマヤグエスが、契約を結んだと発表した。NPB通算381試合で48勝44セーブの31歳左腕。ヤクルトを戦力外となった今オフ、海を渡ってメジャー昇格をめざす。",
+      "sources": [
+        [
+          "サンケイスポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/f912bec61d8967ffd81319c75c5434b80154f5ca"
+        ],
+        [
+          "ベースボールキング",
+          "https://baseballking.jp/ns/748732/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "京本眞",
+      "position": "投手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "154キロ右腕が育成で再契約",
+      "detail": "昨年8月に右ひじの手術を受け、今季終盤に実戦へ戻った190センチ右腕。沖縄のウインターリーグでは2試合9回で14三振を奪い、自己最速に並ぶ154キロも計測した。来季は支配下への復帰をめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/307447/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "石田充冴",
+      "position": "投手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "192センチ右腕が育成で再契約",
+      "detail": "2024年ドラフト4位の右腕。今季は三軍で18試合に投げ防御率5.79だったが、秋にフォームを見直し、沖縄のウインターリーグでは4試合に先発して防御率0.75と好投した。来季は支配下への復帰をめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/307599/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "花田侑樹",
+      "position": "投手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "ファーム防御率1.99の右腕が再契約",
+      "detail": "2021年ドラフト7位で広島新庄高から入団した最速154キロ右腕。今季はファームで10試合に登板し、防御率1.99だった。オフはオーストラリアのリーグで3勝を挙げ、来季は6年目を迎える。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0bd12123228cbda559f4ccec636838ce86127f84"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "千葉隆広",
+      "position": "投手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "育成4年目へ、改めて育成契約",
+      "detail": "2023年育成ドラフト6位で旭川明成高から入団。左肩の手術を乗り越え、今季は二軍公式戦にデビューした。9月のオリックス戦では10三振を奪って初勝利。オフは台湾のウインターリーグにも参加した。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0bd12123228cbda559f4ccec636838ce86127f84"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "村山源",
+      "position": "内野手",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-24",
+      "importance": 1,
+      "ikusei": true,
+      "title": "台湾で盗塁王、改めて育成契約",
+      "detail": "2023年育成ドラフト2位で鹿屋中央高から入団した21歳。オフに参加した台湾のウインターリーグでは16試合で11盗塁を決め、リーグの盗塁王に輝いた。持ち味の足を武器に、来季は4年目に挑む。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0bd12123228cbda559f4ccec636838ce86127f84"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "阪神",
       "kind": "新加入",
       "name": "パトリック・ウィズダム",
