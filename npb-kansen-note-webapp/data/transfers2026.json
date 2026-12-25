@@ -1,8 +1,35 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "オイシックス",
+      "from": "中日",
+      "kind": "新加入",
+      "name": "宇佐見真吾",
+      "position": "捕手",
+      "date": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "importance": 3,
+      "title": "選手兼任コーチで新潟へ",
+      "detail": "巨人、日本ハム、中日でプレーした33歳の捕手。10月に中日から戦力外通告を受け、11月のトライアウトに参加していた。来季は選手兼任バッテリーコーチとして現役を続ける。背番号は33。",
+      "sources": [
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/baseball/2026/12/25/0021171261.shtml"
+        ],
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/25/post2063923/"
+        ],
+        [
+          "球団発表（PR TIMES）",
+          "https://prtimes.com/main/html/rd/p/000000224.000156814.html"
+        ]
+      ]
+    },
     {
       "type": "retire",
       "team": "阪神",
