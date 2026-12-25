@@ -5,6 +5,311 @@
   "items": [
     {
       "type": "move",
+      "team": "熊本ゴールデンラークス",
+      "from": "中日",
+      "kind": "新加入",
+      "name": "川上理偉",
+      "position": "内野手",
+      "date": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "title": "熊本の社会人野球チームへ",
+      "detail": "大分B-リングスから2023年育成ドラフト4位で中日に入団した大分県出身の内野手。9月に戦力外通告を受けていた。熊本ゴールデンラークスが25日、公式Instagramで新人選手の6人目として発表した。",
+      "sources": [
+        [
+          "ドラ要素＠のもとけ（球団公式Instagramを紹介）",
+          "https://dnomotoke.com/archives/20261225183046/"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "園田純規",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "先発右腕が育成で再契約",
+      "detail": "2023年育成ドラフト5位で福岡工大城東高から入団。昨季はファームで8勝0敗、防御率1.42。今季は12試合に先発して5勝5敗、防御率3.66だった。来季は4年目で、一軍のマウンドをめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305529/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "田村朋輝",
+      "position": "投手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "最速159キロ右腕が育成で再契約",
+      "detail": "2022年育成ドラフト2位で酒田南高から入団。今季は救援に回り、自己最速を154キロから159キロまで伸ばした。三軍戦では33試合で防御率1.73。5年目の来季に一軍デビューをめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305514/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "亀田啓太",
+      "position": "捕手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "強肩の捕手が育成で再契約",
+      "detail": "2021年育成ドラフト3位で東海大から入団。今季は故障もあり二軍戦は2試合だったが、三軍戦では53試合で打率.316、2本塁打、26打点を記録した。来季は6年目で支配下をめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305569/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "川原田純平",
+      "position": "内野手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "元ソフトバンクの俊足内野手が再契約",
+      "detail": "2020年ドラフト4位でソフトバンクに入り、一軍出場も経験。昨オフの退団後、トライアウトを経て巨人に育成で加入した。移籍1年目は二軍で32試合に出て打率.329。来季は7年目を迎える。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305649/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "相澤白虎",
+      "position": "外野手",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "三軍で12発の大砲候補が再契約",
+      "detail": "2022年育成ドラフト5位で桐蔭学園高から入団した長打力が持ち味の外野手。三軍戦の本塁打を昨季の6本から12本に倍増させた。二軍戦で放った2安打はどちらも本塁打。来季は5年目となる。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305550/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "木下幹也",
+      "position": "投手",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "ひじの手術から復帰、育成で再契約",
+      "detail": "2020年育成ドラフト4位で横浜高から入団。昨年5月にトミー・ジョン手術を受け、今年8月に三軍戦で復帰した。台湾のウインターリーグでは3試合で防御率1.13。7年目の来季に支配下をめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305387/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "巨人",
+      "name": "中田歩夢",
+      "position": "内野手",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "捕手にも挑戦、育成で再契約",
+      "detail": "2022年育成ドラフト4位で東奥義塾高から入団。2024年に一度は支配下登録されたが、同年オフに育成へ。今季はファームで59試合に出場し、捕手の練習にも取り組んだ。来季は5年目となる。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/305260/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "宇田川優希",
+      "position": "投手",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-25",
+      "importance": 2,
+      "ikusei": true,
+      "title": "WBC優勝右腕、育成で復活めざす",
+      "detail": "2023年WBCの優勝メンバー。昨年3月に右ひじのトミー・ジョン手術を受け、今季は育成選手のまま終えた。来季は開幕前の支配下復帰が目標で、自己最速を上回る160キロを出したいと意気込む。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0c4ec26e38d8170726a3d9a50562743e8a0e900e"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "小木田敦也",
+      "position": "投手",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-25",
+      "importance": 2,
+      "ikusei": true,
+      "title": "度重なる手術を越え、育成で再契約",
+      "detail": "この2年間で、2度のトミー・ジョン手術を含む4度の右ひじ手術を受けた右腕。オリックスと7日に来季の契約を更改した。来季も育成選手としてスタートし、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0c4ec26e38d8170726a3d9a50562743e8a0e900e"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "前佑囲斗",
+      "position": "投手",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "2年連続の手術から再起へ",
+      "detail": "今年7月、2年続けて右ひじのトミー・ジョン手術を受けた右腕。オリックスと7日に来季の契約を更改した。年俸は現状維持とみられ、来季も育成選手として支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0c4ec26e38d8170726a3d9a50562743e8a0e900e"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "大里昂生",
+      "position": "内野手",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "右肩手術からの復活を誓う",
+      "detail": "昨年、右肩の手術を受けた内野手。オリックスと7日に来季の契約を更改し、復活への思いを語った。来季も育成選手としてスタートし、もう一度支配下に戻ることをめざす。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0c4ec26e38d8170726a3d9a50562743e8a0e900e"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "元謙太",
+      "position": "外野手",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "病気を越え、育成で再契約",
+      "detail": "2020年ドラフト2位で中京高から入団。右鎖骨下静脈血栓症の影響もあり、昨オフに育成契約となった。今季はファームで40試合に出場し、1年間プレーを続けた。来季は支配下復帰をめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304754/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "オリックス",
+      "name": "河内康介",
+      "position": "投手",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-25",
+      "importance": 1,
+      "ikusei": true,
+      "title": "けがを越え、育成で再契約",
+      "detail": "2023年ドラフト2位で聖カタリナ学園高から入団した21歳の右腕。今季は右ひざの前十字靱帯断裂と左足の負傷が重なり、公式戦の登板はなかった。ブルペンでの投球を再開し、来季に復帰をめざす。",
+      "sources": [
+        [
+          "ベースボールチャンネル",
+          "https://www.baseballchannel.jp/npb/304892/"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "YBSホールディングス",
       "from": "阪神",
       "kind": "新加入",
