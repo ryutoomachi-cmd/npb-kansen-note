@@ -5,6 +5,29 @@
   "items": [
     {
       "type": "move",
+      "team": "メッツ",
+      "from": "ソフトバンク",
+      "kind": "新加入",
+      "name": "ダーウィンゾン・ヘルナンデス",
+      "position": "投手",
+      "date": "2026-11-27",
+      "addedAt": "2026-12-26",
+      "importance": 4,
+      "title": "メッツと3年契約、メジャー復帰",
+      "detail": "メッツが3年契約を発表した。報道では総額1200万ドル（約19億円）。ソフトバンクでは今季45試合に投げて防御率1.48と好投し、日本一に貢献した救援左腕。メジャー復帰は2022年のレッドソックス以来となる。",
+      "sources": [
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/mlb/2026/11/21/0021056964.shtml"
+        ],
+        [
+          "Mets News Links（メッツの発表文を掲載）",
+          "https://www.metsnewslinks.com/2026/11/press-release-mets-sign-lhp-darwinzon.html"
+        ]
+      ]
+    },
+    {
+      "type": "move",
       "team": "ケベック",
       "from": "広島",
       "kind": "新加入",
