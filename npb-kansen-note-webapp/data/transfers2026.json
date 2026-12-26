@@ -4,6 +4,856 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "stay",
+      "team": "中日",
+      "name": "梅津晃大",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 2,
+      "ikusei": true,
+      "title": "右肩の手術を越え、育成で再契約",
+      "detail": "2018年ドラフト2位の右腕で、一軍では通算33試合に先発。昨年7月に右肩を手術し、今季はリハビリが中心だった。10月には153キロを計測するまで回復し、来年6月に故郷の仙台で投げることを目標に掲げる。",
+      "sources": [
+        [
+          "中日スポーツ・東京中日スポーツ",
+          "https://www.chunichi.co.jp/article/1341933"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/1800060/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "中日",
+      "name": "森山暁生",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "22年ドラ3左腕が育成で再契約",
+      "detail": "2022年ドラフト3位で阿南光高から入団した左腕。昨季は二軍で37試合に投げて防御率2.25だったが、今季は8試合で2勝0敗、防御率4.67だった。来季は5年目で、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2102616/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "中日",
+      "name": "山浅龍之介",
+      "position": "捕手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "22年ドラ4捕手が育成で再契約",
+      "detail": "2022年ドラフト4位で聖光学院高から入団した捕手。育成で迎えた今季は、二軍で昨季の15試合を上回る35試合に出場し、打率.206、4打点だった。来季も育成から支配下への復帰をめざす。",
+      "sources": [
+        [
+          "中日スポーツ・東京中日スポーツ",
+          "https://www.chunichi.co.jp/article/1341943"
+        ],
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2104399/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "村田賢一",
+      "position": "投手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍防御率1.54の右腕が再契約",
+      "detail": "2023年ドラフト4位で明治大から入団した右腕。育成で迎えた今季は、二軍で6試合に投げて4勝1敗、防御率1.54の成績を残した。来季は4年目で、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/1950091/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "井﨑燦志郎",
+      "position": "投手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "188センチ右腕が育成で再契約",
+      "detail": "2021年育成ドラフト3位で、地元の福岡高から入団した188センチの右腕。昨季に初めて二軍のマウンドに上がった。この秋はアジアウインターリーグでも登板。来季は6年目を迎える。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2103821/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "山崎琢磨",
+      "position": "投手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍防御率1.20の右腕が再契約",
+      "detail": "2021年育成ドラフト7位で石見智翠館高から入団した右腕。昨季は二軍での登板がなかったが、今季は4試合に投げて1勝0敗、防御率1.20だった。来季は6年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2103199/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "盛島稜大",
+      "position": "捕手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "187センチの大型捕手が育成再契約",
+      "detail": "2022年育成ドラフト14位で興南高から入団した、187センチの大型捕手。昨季は二軍で打率.111だったが、今季は14試合で打率.281と数字を上げた。来季は5年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2104879/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "藤野恵音",
+      "position": "内野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "俊足の内野手が育成で再契約",
+      "detail": "2021年育成ドラフト1位で戸畑高から入団した、足の速い内野手。今季は二軍で58試合に出場し、打率.261、2本塁打、7盗塁を記録した。来季は6年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2103687/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "佐倉侠史朗",
+      "position": "内野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "左の長距離砲候補が育成で再契約",
+      "detail": "2023年育成ドラフト3位で九州国際大付高から入団した、長打力が売りの左打者。今季は二軍で10試合に出場し、打率.344、1本塁打、8打点だった。来季は4年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2104976/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "中澤恒貴",
+      "position": "内野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "堅守の内野手が育成で再契約",
+      "detail": "2023年育成ドラフト4位で八戸学院光星高から入団した内野手。安定した守備と巧打が持ち味で、今季は二軍で26試合に出場し、打率.278だった。来季は4年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2106340/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "山下恭吾",
+      "position": "内野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "出塁率.415の内野手が育成再契約",
+      "detail": "2022年育成ドラフト2位で福岡大大濠高から入団した内野手。今季は二軍で自己最多の40試合に出場し、打率.271、出塁率.415を記録した。来季は5年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2100447/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "西尾歩真",
+      "position": "内野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍打率.350の内野手が再契約",
+      "detail": "2022年育成ドラフト13位で中京学院大から入団した内野手。二軍で昨季の打率.316に続き、今季も41試合で打率.350、6盗塁と打ち続けた。来季は5年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2107684/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "大泉周也",
+      "position": "外野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍で6本塁打の外野手が再契約",
+      "detail": "2023年育成ドラフト1位で、独立リーグの福島から入団した外野手。今季は二軍で60試合に出場し、打率.296、6本塁打、29打点と結果を残した。来季は4年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2107184/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ソフトバンク",
+      "name": "甲斐生海",
+      "position": "外野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 2,
+      "ikusei": true,
+      "title": "脳挫傷からの復活へ、育成再契約",
+      "detail": "登録名は「生海」。2022年ドラフト3位で東北福祉大から入団した、長打力が持ち味の外野手。2024年に脳挫傷と診断され、昨季に約1年半ぶりの実戦復帰を果たした。支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2107661/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "楽天",
+      "name": "德山一翔",
+      "position": "投手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "ひじの手術から実戦復帰し再契約",
+      "detail": "2024年ドラフト2位で環太平洋大から入団した左腕。昨年7月にトミー・ジョン手術を受けて育成契約に。今季は二軍で2試合に投げて計2回を無失点、3三振だった。来季は3年目を迎える。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2108444/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "楽天",
+      "name": "水上桂",
+      "position": "捕手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "強肩の捕手が育成で再契約",
+      "detail": "2019年ドラフト7位で明石商高から入団した強肩の捕手。昨季は二軍で盗塁阻止率.388を記録した。今季は43試合に出場して打率.207。来季は8年目で、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/1900118/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "野村大樹",
+      "position": "捕手",
+      "date": "2026-11-30",
+      "addedAt": "2026-12-26",
+      "importance": 2,
+      "ikusei": true,
+      "title": "捕手に挑戦中の打者が育成再契約",
+      "detail": "2018年ドラフト3位でソフトバンクに入り、その後西武へ移った右の強打者。昨オフに育成契約となり、内野手から捕手に挑戦している。今季は二軍で23試合、打率.263、2本塁打だった。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/1800108/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "上間永遠",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍で3勝の右腕が育成で再契約",
+      "detail": "2019年ドラフト7位で、独立リーグの徳島から入団した右腕。今季は二軍で10試合に投げて3勝1敗、防御率2.81の成績を残した。来季は8年目で、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/1900067/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "宮澤太成",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "北海道大出身の右腕が育成再契約",
+      "detail": "北海道大から独立リーグの徳島を経て、2023年ドラフト5位で入団した右腕。今季は二軍で29試合に救援し、防御率3.16、31回1/3で32三振を奪った。支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2109986/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "三浦大輝",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "スライダーが武器の右腕が再契約",
+      "detail": "2022年育成ドラフト3位で中京大から入団した右腕。昨季は二軍で防御率1.50だったが、今季は28試合に救援して1勝1敗、防御率5.23だった。来季は5年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2107876/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "木瀬翔太",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍デビューの右腕が育成再契約",
+      "detail": "2023年育成ドラフト5位で北嵯峨高から入団した187センチの右腕。体づくりの2年を経て、今季は二軍の公式戦に初登板し、先発で3回を1失点だった。来季は4年目を迎える。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2112154/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "高橋礼",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 2,
+      "ikusei": true,
+      "title": "19年新人王の下手投げが再契約",
+      "detail": "ソフトバンク時代の2019年に新人王に輝いた下手投げの右腕。巨人を経て今季から西武に育成で加わり、二軍で37試合に投げて5セーブ、防御率1.78と復調した。支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/1700130/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "野田海人",
+      "position": "捕手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "両ひざ手術から復調、育成再契約",
+      "detail": "2022年ドラフト3位で九州国際大付高から入団した捕手。両ひざの手術を経て、今季は二軍で35試合に出場し、打率.292と打撃でもアピールした。来季は5年目で、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2104975/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "西武",
+      "name": "古賀輝希",
+      "position": "内野手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "24年ドラ7内野手が育成で再契約",
+      "detail": "2024年ドラフト7位で、社会人の千曲川硬式野球クラブから入団した内野手。育成で迎えた今季は二軍で31試合に出場し、打率.243だった。来季は3年目で、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2117860/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "秋山正雲",
+      "position": "投手",
+      "date": "2026-11-20",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "21年ドラ4左腕が育成で再契約",
+      "detail": "2021年ドラフト4位で二松学舎大付高から入団した左腕。今季は二軍で15試合のうち11試合に先発したが、3勝3敗、防御率5.02だった。来季は6年目で、支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2103479/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "武内涼太",
+      "position": "投手",
+      "date": "2026-11-19",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "ひじの手術から復帰、育成再契約",
+      "detail": "2023年育成ドラフト1位で星稜高から入団した、速球が武器の右腕。昨年7月にトミー・ジョン手術を受けたが、今季は二軍で3試合に登板した。来季は4年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2104237/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "中村亮太",
+      "position": "投手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍で75回超の右腕が育成再契約",
+      "detail": "2020年育成ドラフト8位でソフトバンクに入り、昨季からロッテでプレーする右腕。今季は二軍で21試合のうち10試合に先発し、75回2/3を投げて防御率3.69。支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2000120/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "富山紘之進",
+      "position": "捕手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "強肩の若手捕手が育成で再契約",
+      "detail": "2023年育成ドラフト5位で会津北嶺高から入団した強肩の捕手。今季は二軍で31試合に出場し、打率.194、4打点だった。来季は4年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2112166/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "金田優太",
+      "position": "内野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "右手の手術を越え、育成で再契約",
+      "detail": "2022年ドラフト5位で浦和学院高から入団した内野手。昨年7月に右手を手術し、育成で迎えた今季は二軍で64試合に出場して打率.262、3本塁打だった。支配下への復帰をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2103463/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "松石信八",
+      "position": "内野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "守備範囲の広い内野手が育成再契約",
+      "detail": "2023年育成ドラフト2位で藤蔭高から入団した、守備範囲の広い内野手。今季は二軍で77試合に出場し、打率.251、7盗塁を記録した。来季は4年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2112139/top"
+        ]
+      ]
+    },
+    {
+      "type": "stay",
+      "team": "ロッテ",
+      "name": "藤田和樹",
+      "position": "外野手",
+      "date": "2026-11-18",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "title": "二軍で2本塁打の外野手が再契約",
+      "detail": "2023年育成ドラフト4位で延岡学園高から入団した外野手。今季は二軍で29試合に出場し、打率.255、2本塁打、7打点だった。来季は4年目で、支配下登録をめざす。",
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2112164/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "巨人",
+      "name": "黄錦豪",
+      "position": "投手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2114860/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "中日",
+      "name": "マルティネス",
+      "position": "投手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2118421/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ソフトバンク",
+      "name": "澤柳亮太郎",
+      "position": "投手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2103716/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ソフトバンク",
+      "name": "サルディ",
+      "position": "投手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2112812/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ソフトバンク",
+      "name": "アルモンテ",
+      "position": "内野手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2112789/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ソフトバンク",
+      "name": "オスーナ",
+      "position": "外野手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2108930/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ロッテ",
+      "name": "ラドニー",
+      "position": "投手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2122505/top"
+        ]
+      ]
+    },
+    {
+      "type": "free",
+      "team": "ロッテ",
+      "name": "アセベド",
+      "position": "外野手",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-26",
+      "importance": 1,
+      "ikusei": true,
+      "sources": [
+        [
+          "スポーツナビ 入退団情報",
+          "https://baseball.yahoo.co.jp/npb/transfer"
+        ],
+        [
+          "スポーツナビ 選手情報",
+          "https://baseball.yahoo.co.jp/npb/player/2118442/top"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "team": "メッツ",
       "from": "ソフトバンク",
