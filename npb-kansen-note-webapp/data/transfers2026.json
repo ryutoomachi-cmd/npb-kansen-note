@@ -1,8 +1,66 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "ケベック",
+      "from": "広島",
+      "kind": "新加入",
+      "name": "松本竜也",
+      "position": "投手",
+      "date": "2026-12-25",
+      "addedAt": "2026-12-26",
+      "importance": 3,
+      "title": "カナダの独立リーグ球団へ",
+      "detail": "北米独立リーグのケベック・キャピタルズと契約したと、海外挑戦の支援会社が発表した。広島では1年目に50試合に登板し、一軍通算80試合。今季は二軍で防御率2.35だったが、10月に戦力外となっていた。",
+      "sources": [
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/71b3c551bd8e2df1e873fb02eaa252ff15c07f63"
+        ],
+        [
+          "高校野球ドットコム（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/3591c0e60c76f5482886e1b1a2e1501cd732c686"
+        ],
+        [
+          "安芸の者がゆく（支援会社の公式Instagramを紹介）",
+          "https://akinomono.jp/e/carp-2026-12-25-matsumoto-tatsuya-quebec-capitales"
+        ],
+        [
+          "010-sports",
+          "https://www.010-sports.jp/archives/33005"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ケベック",
+      "from": "ヤクルト",
+      "kind": "新加入",
+      "name": "沼田翔平",
+      "position": "投手",
+      "date": "2026-12-25",
+      "addedAt": "2026-12-26",
+      "importance": 3,
+      "title": "カナダの独立リーグ球団へ",
+      "detail": "北米独立リーグのケベック・キャピタルズと契約したと、海外挑戦の支援会社が発表した。巨人を経て2023年に育成でヤクルトへ入り、2025年7月に支配下登録された26歳。メジャーを目標に海を渡る。",
+      "sources": [
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/71b3c551bd8e2df1e873fb02eaa252ff15c07f63"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/19b7bd3e244d76af9be0cb0f8eac5f84f3e593a4"
+        ],
+        [
+          "安芸の者がゆく（支援会社の公式Instagramを紹介）",
+          "https://akinomono.jp/e/carp-2026-12-25-matsumoto-tatsuya-quebec-capitales"
+        ]
+      ]
+    },
     {
       "type": "move",
       "team": "熊本ゴールデンラークス",
