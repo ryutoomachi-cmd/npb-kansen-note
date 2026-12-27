@@ -4,6 +4,31 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "retire",
+      "team": "コトラーシュカ・プラハ",
+      "name": "宇草孔基",
+      "position": "外野手",
+      "date": "2026-12-26",
+      "addedAt": "2026-12-27",
+      "importance": 3,
+      "title": "元広島の外野手が現役引退",
+      "detail": "広島で6年間プレーした29歳。2025年10月に戦力外通告を受け、今年はチェコのコトラーシュカ・プラハでプレーした。自身のインスタグラムで、今季限りで現役を終えて第二の人生へ進むと報告した。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/27/post2064561/"
+        ],
+        [
+          "ベースボールキング",
+          "https://baseballking.jp/ns/748891/"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a5d74be49be29b2ae0a67a21215383b22c15ad2e"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "team": "台鋼ホークス",
       "from": "オリックス",
