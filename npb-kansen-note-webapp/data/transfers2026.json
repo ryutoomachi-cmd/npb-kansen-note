@@ -1,8 +1,77 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "台鋼ホークス",
+      "from": "オリックス",
+      "kind": "新加入",
+      "name": "阿部翔太",
+      "position": "投手",
+      "date": "2026-12-27",
+      "addedAt": "2026-12-27",
+      "importance": 4,
+      "title": "台湾プロ野球で現役続行",
+      "detail": "台湾の台鋼ホークスが27日未明に加入を発表した。背番号は87。オリックスでは救援で通算143試合に登板し、2022年は防御率0.61で日本一に貢献。10月に戦力外となり、入団テストで3回を完全に抑えて契約をつかんだ。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/44553fe54f72e2e39ded1a2fda8eea8bb90d69e2"
+        ],
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a42e54e468094625a892148fc04f0cc3f3bcf256"
+        ],
+        [
+          "ETtoday（台湾・球団発表を報道）",
+          "https://sports.ettoday.net/news/3295297"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "中日",
+      "name": "知野直人",
+      "position": "内野手",
+      "date": "2026-12-27",
+      "addedAt": "2026-12-27",
+      "importance": 3,
+      "title": "現役引退を表明",
+      "detail": "26日深夜放送のTBS系の特番で進路が明らかになった。DeNA時代の2023年には、巨人戦で代打逆転満塁本塁打を放った。現役ドラフトで中日に移った今季は6試合の出場にとどまり、10月に戦力外に。一軍通算129試合。",
+      "sources": [
+        [
+          "高校野球ドットコム（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/23acea448ba5171f7eaca32b753889a6e5fe24fb"
+        ],
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/1d65cf7d4aff7500e6e47cd5b2a8b67cd30cc18e"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
+      "team": "埼玉武蔵ヒートベアーズ",
+      "name": "伊藤翔",
+      "position": "投手",
+      "date": "2026-12-27",
+      "addedAt": "2026-12-27",
+      "importance": 2,
+      "title": "引退し、古巣・西武の打撃投手に",
+      "detail": "2017年ドラフト3位で西武に入り、一軍通算47試合に登板した右腕。2024年に戦力外となった後は、メキシコや独立リーグの埼玉武蔵でプレーした。11月のトライアウトを経て、26日深夜放送のTBS系の特番で引退を表明した。",
+      "sources": [
+        [
+          "高校野球ドットコム（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/eebdfa1eaaba688304422580c9b18ad78cb46801"
+        ],
+        [
+          "高校野球ドットコム（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/23acea448ba5171f7eaca32b753889a6e5fe24fb"
+        ]
+      ]
+    },
     {
       "type": "stay",
       "team": "中日",
