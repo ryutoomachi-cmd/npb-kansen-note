@@ -4,6 +4,32 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "move",
+      "team": "ケベック",
+      "kind": "新加入",
+      "name": "田村伊知郎",
+      "position": "投手",
+      "date": "2026-12-25",
+      "addedAt": "2026-12-27",
+      "importance": 3,
+      "title": "元西武の右腕、カナダの独立リーグへ",
+      "detail": "北米独立リーグのケベック・キャピタルズとの契約を海外挑戦の支援会社が発表し、26日に本人も報告した。西武で通算150試合に登板した32歳。2025年に戦力外となり、今季途中まで韓国の斗山でプレーしていた。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/27/post2064594/"
+        ],
+        [
+          "Full-Count（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/752cd4b5816a7a0da9b5373d4a0f8300036df324"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/e8db613d037159eed9abce3b51609aa6ee18a206"
+        ]
+      ]
+    },
+    {
       "type": "retire",
       "team": "コトラーシュカ・プラハ",
       "name": "宇草孔基",
