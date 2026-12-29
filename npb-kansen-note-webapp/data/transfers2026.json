@@ -5,6 +5,28 @@
   "items": [
     {
       "type": "retire",
+      "team": "阪神",
+      "name": "伊藤稜",
+      "position": "投手",
+      "date": "2026-12-24",
+      "addedAt": "2026-12-29",
+      "importance": 1,
+      "ikusei": true,
+      "title": "選手を退き、球団スタッフに",
+      "detail": "球団が24日に発表した人事で、来年1月1日からファーム・育成担当のサブマネジャーを務めることが決まった。2021年の育成ドラフト1位で入団した27歳の左腕。2025年には2軍で8勝を挙げたが、9月に戦力外通告を受けていた。",
+      "sources": [
+        [
+          "まるスポ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/a2caaeec4fff57294c17a502ff1457191b02f28d"
+        ],
+        [
+          "スポニチアネックス（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/0c0f14f337089355d6f2b44f199c27e7839ddb9c"
+        ]
+      ]
+    },
+    {
+      "type": "retire",
       "team": "巨人",
       "name": "吉村優聖歩",
       "position": "投手",
