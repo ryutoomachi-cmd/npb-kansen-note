@@ -1,8 +1,31 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "move",
+      "team": "日立製作所",
+      "from": "ロッテ",
+      "kind": "新加入",
+      "name": "石垣勝海",
+      "position": "内野手",
+      "date": "2026-12-28",
+      "addedAt": "2026-12-29",
+      "importance": 2,
+      "title": "社会人の強豪・日立製作所へ",
+      "detail": "本人がSNSで、来年から社会人野球の日立製作所でプレーすると報告した。本名は石垣雅海。中日から現役ドラフトでロッテに移り、10月に戦力外通告を受けた。11月のトライアウトにも参加していた。",
+      "sources": [
+        [
+          "高校野球ドットコム",
+          "https://www.hb-nippon.com/articles/19831"
+        ],
+        [
+          "ドラ要素＠のもとけ（本人のInstagramを紹介）",
+          "https://dnomotoke.com/archives/20261228210053/"
+        ]
+      ]
+    },
     {
       "type": "move",
       "team": "宮崎",
