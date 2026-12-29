@@ -4,6 +4,47 @@
   "showUntil": "2027-03-31",
   "items": [
     {
+      "type": "retire",
+      "team": "巨人",
+      "name": "吉村優聖歩",
+      "position": "投手",
+      "date": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "importance": 1,
+      "ikusei": true,
+      "title": "トルネード左腕が現役引退",
+      "detail": "明徳義塾高から2022年の育成3位で入団した22歳の左腕。体を大きくひねる投げ方が持ち味で、今季は3軍で29試合に登板し防御率1.32だった。9月に戦力外通告を受けていた。今後の進路は未定という。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/323155b571cefcf379fff84911cbcd5c55ba4bf2"
+        ],
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/3193bca7029b34c3a7549023f2ad9b53a7efc60b"
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "team": "ダイワコーポレーション",
+      "from": "巨人",
+      "kind": "新加入",
+      "name": "田上優弥",
+      "position": "内野手",
+      "date": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "importance": 1,
+      "title": "就職し、軟式野球部でプレー",
+      "detail": "日大藤沢高から2023年の育成4位で巨人に入った21歳の大型内野手。3年目の今季は2軍の公式戦に出られず、9月に戦力外通告を受けた。会社に入り、軟式野球部で野球を続けることがわかった。",
+      "sources": [
+        [
+          "スポーツ報知（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/42c58bfec1b5231be58b76f0fc348d5159e0d715"
+        ]
+      ]
+    },
+    {
       "type": "move",
       "team": "ダイワコーポレーション",
       "from": "DeNA",
