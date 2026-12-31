@@ -1,8 +1,33 @@
 {
   "title": "2026 オフの移籍・去就",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-31",
   "showUntil": "2027-03-31",
   "items": [
+    {
+      "type": "retire",
+      "team": "西武",
+      "name": "茶野篤政",
+      "position": "外野手",
+      "date": "2026-12-31",
+      "addedAt": "2026-12-31",
+      "importance": 3,
+      "title": "育成新人初の開幕スタメン男が引退",
+      "detail": "2023年にオリックスで、育成入団の新人として史上初の開幕スタメンを果たした27歳。昨オフの現役ドラフトで西武に移り、今季は16試合に出場した。10月に戦力外通告を受けていた。今後は野球界を離れ、社会人として歩むという。",
+      "sources": [
+        [
+          "Full-Count",
+          "https://full-count.jp/2026/12/31/post2065712/"
+        ],
+        [
+          "デイリースポーツ",
+          "https://www.daily.co.jp/baseball/2026/12/31/0021188449.shtml"
+        ],
+        [
+          "日刊スポーツ（Yahoo!ニュース）",
+          "https://news.yahoo.co.jp/articles/b6ab34f07795950d7cf682313a9b0f4d7f422818"
+        ]
+      ]
+    },
     {
       "type": "retire",
       "team": "阪神",
